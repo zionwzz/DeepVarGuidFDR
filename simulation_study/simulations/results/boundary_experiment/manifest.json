@@ -1,0 +1,716 @@
+{
+  "cells": [
+    {
+      "beta": 0.3,
+      "cell_id": "B_m500_b0.3_x0.5",
+      "direction": "both",
+      "m": 500,
+      "n": 388,
+      "r_ratio": 0.5,
+      "reps": 500
+    },
+    {
+      "beta": 0.3,
+      "cell_id": "B_m500_b0.3_x0.8",
+      "direction": "both",
+      "m": 500,
+      "n": 388,
+      "r_ratio": 0.8,
+      "reps": 500
+    },
+    {
+      "beta": 0.3,
+      "cell_id": "B_m500_b0.3_x1.0",
+      "direction": "both",
+      "m": 500,
+      "n": 388,
+      "r_ratio": 1.0,
+      "reps": 500
+    },
+    {
+      "beta": 0.3,
+      "cell_id": "B_m500_b0.3_x1.2",
+      "direction": "both",
+      "m": 500,
+      "n": 388,
+      "r_ratio": 1.2,
+      "reps": 500
+    },
+    {
+      "beta": 0.3,
+      "cell_id": "B_m500_b0.3_x1.5",
+      "direction": "both",
+      "m": 500,
+      "n": 388,
+      "r_ratio": 1.5,
+      "reps": 500
+    },
+    {
+      "beta": 0.3,
+      "cell_id": "B_m500_b0.3_x2.0",
+      "direction": "both",
+      "m": 500,
+      "n": 388,
+      "r_ratio": 2.0,
+      "reps": 500
+    },
+    {
+      "beta": 0.3,
+      "cell_id": "B_m500_b0.3_x3.0",
+      "direction": "both",
+      "m": 500,
+      "n": 388,
+      "r_ratio": 3.0,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m500_b0.5_x0.5",
+      "direction": "both",
+      "m": 500,
+      "n": 388,
+      "r_ratio": 0.5,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m500_b0.5_x0.8",
+      "direction": "both",
+      "m": 500,
+      "n": 388,
+      "r_ratio": 0.8,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m500_b0.5_x1.0",
+      "direction": "both",
+      "m": 500,
+      "n": 388,
+      "r_ratio": 1.0,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m500_b0.5_x1.2",
+      "direction": "both",
+      "m": 500,
+      "n": 388,
+      "r_ratio": 1.2,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m500_b0.5_x1.5",
+      "direction": "both",
+      "m": 500,
+      "n": 388,
+      "r_ratio": 1.5,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m500_b0.5_x2.0",
+      "direction": "both",
+      "m": 500,
+      "n": 388,
+      "r_ratio": 2.0,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m500_b0.5_x3.0",
+      "direction": "both",
+      "m": 500,
+      "n": 388,
+      "r_ratio": 3.0,
+      "reps": 500
+    },
+    {
+      "beta": 0.7,
+      "cell_id": "B_m500_b0.7_x0.5",
+      "direction": "both",
+      "m": 500,
+      "n": 388,
+      "r_ratio": 0.5,
+      "reps": 500
+    },
+    {
+      "beta": 0.7,
+      "cell_id": "B_m500_b0.7_x0.8",
+      "direction": "both",
+      "m": 500,
+      "n": 388,
+      "r_ratio": 0.8,
+      "reps": 500
+    },
+    {
+      "beta": 0.7,
+      "cell_id": "B_m500_b0.7_x1.0",
+      "direction": "both",
+      "m": 500,
+      "n": 388,
+      "r_ratio": 1.0,
+      "reps": 500
+    },
+    {
+      "beta": 0.7,
+      "cell_id": "B_m500_b0.7_x1.2",
+      "direction": "both",
+      "m": 500,
+      "n": 388,
+      "r_ratio": 1.2,
+      "reps": 500
+    },
+    {
+      "beta": 0.7,
+      "cell_id": "B_m500_b0.7_x1.5",
+      "direction": "both",
+      "m": 500,
+      "n": 388,
+      "r_ratio": 1.5,
+      "reps": 500
+    },
+    {
+      "beta": 0.7,
+      "cell_id": "B_m500_b0.7_x2.0",
+      "direction": "both",
+      "m": 500,
+      "n": 388,
+      "r_ratio": 2.0,
+      "reps": 500
+    },
+    {
+      "beta": 0.7,
+      "cell_id": "B_m500_b0.7_x3.0",
+      "direction": "both",
+      "m": 500,
+      "n": 388,
+      "r_ratio": 3.0,
+      "reps": 500
+    },
+    {
+      "beta": 0.3,
+      "cell_id": "B_m2000_b0.3_x0.5",
+      "direction": "both",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 0.5,
+      "reps": 500
+    },
+    {
+      "beta": 0.3,
+      "cell_id": "B_m2000_b0.3_x0.8",
+      "direction": "both",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 0.8,
+      "reps": 500
+    },
+    {
+      "beta": 0.3,
+      "cell_id": "B_m2000_b0.3_x1.0",
+      "direction": "both",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 1.0,
+      "reps": 500
+    },
+    {
+      "beta": 0.3,
+      "cell_id": "B_m2000_b0.3_x1.2",
+      "direction": "both",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 1.2,
+      "reps": 500
+    },
+    {
+      "beta": 0.3,
+      "cell_id": "B_m2000_b0.3_x1.5",
+      "direction": "both",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 1.5,
+      "reps": 500
+    },
+    {
+      "beta": 0.3,
+      "cell_id": "B_m2000_b0.3_x2.0",
+      "direction": "both",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 2.0,
+      "reps": 500
+    },
+    {
+      "beta": 0.3,
+      "cell_id": "B_m2000_b0.3_x3.0",
+      "direction": "both",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 3.0,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m2000_b0.5_x0.5",
+      "direction": "both",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 0.5,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m2000_b0.5_x0.5_level",
+      "direction": "level",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 0.5,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m2000_b0.5_x0.5_scale",
+      "direction": "scale",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 0.5,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m2000_b0.5_x0.8",
+      "direction": "both",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 0.8,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m2000_b0.5_x0.8_level",
+      "direction": "level",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 0.8,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m2000_b0.5_x0.8_scale",
+      "direction": "scale",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 0.8,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m2000_b0.5_x1.0",
+      "direction": "both",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 1.0,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m2000_b0.5_x1.0_level",
+      "direction": "level",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 1.0,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m2000_b0.5_x1.0_scale",
+      "direction": "scale",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 1.0,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m2000_b0.5_x1.2",
+      "direction": "both",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 1.2,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m2000_b0.5_x1.2_level",
+      "direction": "level",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 1.2,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m2000_b0.5_x1.2_scale",
+      "direction": "scale",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 1.2,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m2000_b0.5_x1.5",
+      "direction": "both",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 1.5,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m2000_b0.5_x1.5_level",
+      "direction": "level",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 1.5,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m2000_b0.5_x1.5_scale",
+      "direction": "scale",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 1.5,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m2000_b0.5_x2.0",
+      "direction": "both",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 2.0,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m2000_b0.5_x2.0_level",
+      "direction": "level",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 2.0,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m2000_b0.5_x2.0_scale",
+      "direction": "scale",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 2.0,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m2000_b0.5_x3.0",
+      "direction": "both",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 3.0,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m2000_b0.5_x3.0_level",
+      "direction": "level",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 3.0,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m2000_b0.5_x3.0_scale",
+      "direction": "scale",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 3.0,
+      "reps": 500
+    },
+    {
+      "beta": 0.7,
+      "cell_id": "B_m2000_b0.7_x0.5",
+      "direction": "both",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 0.5,
+      "reps": 500
+    },
+    {
+      "beta": 0.7,
+      "cell_id": "B_m2000_b0.7_x0.8",
+      "direction": "both",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 0.8,
+      "reps": 500
+    },
+    {
+      "beta": 0.7,
+      "cell_id": "B_m2000_b0.7_x1.0",
+      "direction": "both",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 1.0,
+      "reps": 500
+    },
+    {
+      "beta": 0.7,
+      "cell_id": "B_m2000_b0.7_x1.2",
+      "direction": "both",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 1.2,
+      "reps": 500
+    },
+    {
+      "beta": 0.7,
+      "cell_id": "B_m2000_b0.7_x1.5",
+      "direction": "both",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 1.5,
+      "reps": 500
+    },
+    {
+      "beta": 0.7,
+      "cell_id": "B_m2000_b0.7_x2.0",
+      "direction": "both",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 2.0,
+      "reps": 500
+    },
+    {
+      "beta": 0.7,
+      "cell_id": "B_m2000_b0.7_x3.0",
+      "direction": "both",
+      "m": 2000,
+      "n": 579,
+      "r_ratio": 3.0,
+      "reps": 500
+    },
+    {
+      "beta": 0.3,
+      "cell_id": "B_m20000_b0.3_x0.5",
+      "direction": "both",
+      "m": 20000,
+      "n": 982,
+      "r_ratio": 0.5,
+      "reps": 500
+    },
+    {
+      "beta": 0.3,
+      "cell_id": "B_m20000_b0.3_x0.8",
+      "direction": "both",
+      "m": 20000,
+      "n": 982,
+      "r_ratio": 0.8,
+      "reps": 500
+    },
+    {
+      "beta": 0.3,
+      "cell_id": "B_m20000_b0.3_x1.0",
+      "direction": "both",
+      "m": 20000,
+      "n": 982,
+      "r_ratio": 1.0,
+      "reps": 500
+    },
+    {
+      "beta": 0.3,
+      "cell_id": "B_m20000_b0.3_x1.2",
+      "direction": "both",
+      "m": 20000,
+      "n": 982,
+      "r_ratio": 1.2,
+      "reps": 500
+    },
+    {
+      "beta": 0.3,
+      "cell_id": "B_m20000_b0.3_x1.5",
+      "direction": "both",
+      "m": 20000,
+      "n": 982,
+      "r_ratio": 1.5,
+      "reps": 500
+    },
+    {
+      "beta": 0.3,
+      "cell_id": "B_m20000_b0.3_x2.0",
+      "direction": "both",
+      "m": 20000,
+      "n": 982,
+      "r_ratio": 2.0,
+      "reps": 500
+    },
+    {
+      "beta": 0.3,
+      "cell_id": "B_m20000_b0.3_x3.0",
+      "direction": "both",
+      "m": 20000,
+      "n": 982,
+      "r_ratio": 3.0,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m20000_b0.5_x0.5",
+      "direction": "both",
+      "m": 20000,
+      "n": 982,
+      "r_ratio": 0.5,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m20000_b0.5_x0.8",
+      "direction": "both",
+      "m": 20000,
+      "n": 982,
+      "r_ratio": 0.8,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m20000_b0.5_x1.0",
+      "direction": "both",
+      "m": 20000,
+      "n": 982,
+      "r_ratio": 1.0,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m20000_b0.5_x1.2",
+      "direction": "both",
+      "m": 20000,
+      "n": 982,
+      "r_ratio": 1.2,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m20000_b0.5_x1.5",
+      "direction": "both",
+      "m": 20000,
+      "n": 982,
+      "r_ratio": 1.5,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m20000_b0.5_x2.0",
+      "direction": "both",
+      "m": 20000,
+      "n": 982,
+      "r_ratio": 2.0,
+      "reps": 500
+    },
+    {
+      "beta": 0.5,
+      "cell_id": "B_m20000_b0.5_x3.0",
+      "direction": "both",
+      "m": 20000,
+      "n": 982,
+      "r_ratio": 3.0,
+      "reps": 500
+    },
+    {
+      "beta": 0.7,
+      "cell_id": "B_m20000_b0.7_x0.5",
+      "direction": "both",
+      "m": 20000,
+      "n": 982,
+      "r_ratio": 0.5,
+      "reps": 500
+    },
+    {
+      "beta": 0.7,
+      "cell_id": "B_m20000_b0.7_x0.8",
+      "direction": "both",
+      "m": 20000,
+      "n": 982,
+      "r_ratio": 0.8,
+      "reps": 500
+    },
+    {
+      "beta": 0.7,
+      "cell_id": "B_m20000_b0.7_x1.0",
+      "direction": "both",
+      "m": 20000,
+      "n": 982,
+      "r_ratio": 1.0,
+      "reps": 500
+    },
+    {
+      "beta": 0.7,
+      "cell_id": "B_m20000_b0.7_x1.2",
+      "direction": "both",
+      "m": 20000,
+      "n": 982,
+      "r_ratio": 1.2,
+      "reps": 500
+    },
+    {
+      "beta": 0.7,
+      "cell_id": "B_m20000_b0.7_x1.5",
+      "direction": "both",
+      "m": 20000,
+      "n": 982,
+      "r_ratio": 1.5,
+      "reps": 500
+    },
+    {
+      "beta": 0.7,
+      "cell_id": "B_m20000_b0.7_x2.0",
+      "direction": "both",
+      "m": 20000,
+      "n": 982,
+      "r_ratio": 2.0,
+      "reps": 500
+    },
+    {
+      "beta": 0.7,
+      "cell_id": "B_m20000_b0.7_x3.0",
+      "direction": "both",
+      "m": 20000,
+      "n": 982,
+      "r_ratio": 3.0,
+      "reps": 500
+    }
+  ],
+  "experiment": "boundary",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.3.1",
+    "scipy": "1.16.1"
+  },
+  "python": "3.13.6",
+  "qs": [
+    0.05,
+    0.1
+  ],
+  "seed_entropy": 20261107,
+  "smoke": false,
+  "streams": [
+    628000521,
+    3766639704,
+    2626828863,
+    1905932316
+  ]
+}

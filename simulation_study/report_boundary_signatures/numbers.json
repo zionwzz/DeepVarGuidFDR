@@ -1,0 +1,58 @@
+{
+ "boundary": {
+  "cells": 77,
+  "m2000_beta0.5_ratio2": {
+   "joint": {
+    "GS": 66.9,
+    "BH": 66.9,
+    "Union": 32.0
+   },
+   "level": {
+    "GS": 67.2,
+    "BH": 67.2,
+    "Union": 70.3
+   },
+   "scale": {
+    "GS": 66.9,
+    "BH": 67.0,
+    "Union": 70.1
+   }
+  },
+  "GS_power_beta0.5_by_m": {
+   "0.5": [
+    1.8,
+    1.5,
+    0.9
+   ],
+   "1.0": [
+    12.7,
+    14.1,
+    17.6
+   ],
+   "2.0": [
+    60.8,
+    66.9,
+    76.7
+   ]
+  },
+  "largest_gap_GS_BH_power_joint_grid": 0.77
+ },
+ "signatures": {
+  "gauss": {
+   "NS-GS": {
+    "all_loss": 0.918
+   },
+   "NS-BH": {
+    "all_loss": 0.809
+   }
+  },
+  "t5": {
+   "NS-GS": {
+    "all_loss": 0.958
+   },
+   "NS-BH": {
+    "all_loss": 0.917
+   }
+  }
+ }
+}

@@ -1,0 +1,58 @@
+{
+  "cells": [
+    {
+      "N": 168,
+      "cal_mode": "mixed_balanced",
+      "cell_id": "A_silu64_gauss",
+      "innovation": "gauss",
+      "m": 168,
+      "m_tr": 783,
+      "n": 24,
+      "n_cal": 24,
+      "n_tr": 24,
+      "nonlinear": true,
+      "pi0": 0.9,
+      "pi0_cal": 0.9,
+      "r": 1.0,
+      "reps": 300,
+      "rho": 0.3
+    },
+    {
+      "N": 168,
+      "cal_mode": "mixed_balanced",
+      "cell_id": "A_silu64_t5",
+      "innovation": "t5",
+      "m": 168,
+      "m_tr": 783,
+      "n": 24,
+      "n_cal": 24,
+      "n_tr": 24,
+      "nonlinear": true,
+      "pi0": 0.9,
+      "pi0_cal": 0.9,
+      "r": 1.0,
+      "reps": 300,
+      "rho": 0.3
+    }
+  ],
+  "experiment": "signatures",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.3.1",
+    "scipy": "1.16.1",
+    "torch": "2.9.1"
+  },
+  "python": "3.13.6",
+  "qs": [
+    0.05,
+    0.1
+  ],
+  "seed_entropy": 20261107,
+  "smoke": false,
+  "streams": [
+    628000521,
+    3766639704,
+    2626828863,
+    1905932316
+  ]
+}

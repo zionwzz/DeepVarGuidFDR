@@ -1,0 +1,78 @@
+{
+  "all_complete": true,
+  "all_manifests_match": true,
+  "experiments": [
+    {
+      "cells": 15,
+      "complete": true,
+      "experiment": "R",
+      "failed_batches": [],
+      "manifest_matches": true,
+      "minimum_replicates_per_cell": 500,
+      "planned_cells": 15,
+      "planned_replications": 10500,
+      "replications": 10500,
+      "rows": 420000
+    },
+    {
+      "cells": 24,
+      "complete": true,
+      "experiment": "G",
+      "failed_batches": [],
+      "manifest_matches": true,
+      "minimum_replicates_per_cell": 500,
+      "planned_cells": 24,
+      "planned_replications": 12000,
+      "replications": 12000,
+      "rows": 384000
+    },
+    {
+      "cells": 9,
+      "complete": true,
+      "experiment": "S",
+      "failed_batches": [],
+      "manifest_matches": true,
+      "minimum_replicates_per_cell": 500,
+      "planned_cells": 9,
+      "planned_replications": 4500,
+      "replications": 4500,
+      "rows": 144000
+    },
+    {
+      "cells": 13,
+      "complete": true,
+      "experiment": "K",
+      "failed_batches": [],
+      "manifest_matches": true,
+      "minimum_replicates_per_cell": 500,
+      "planned_cells": 13,
+      "planned_replications": 6500,
+      "replications": 6500,
+      "rows": 208000
+    },
+    {
+      "cells": 15,
+      "complete": true,
+      "experiment": "N",
+      "failed_batches": [],
+      "manifest_matches": true,
+      "minimum_replicates_per_cell": 200,
+      "planned_cells": 15,
+      "planned_replications": 3000,
+      "replications": 3000,
+      "rows": 120000
+    },
+    {
+      "cells": 25,
+      "complete": true,
+      "experiment": "H",
+      "failed_batches": [],
+      "manifest_matches": true,
+      "minimum_replicates_per_cell": 200,
+      "planned_cells": 25,
+      "planned_replications": 7400,
+      "replications": 7400,
+      "rows": 207200
+    }
+  ]
+}

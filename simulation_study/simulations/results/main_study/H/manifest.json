@@ -1,0 +1,542 @@
+{
+  "cells": [
+    {
+      "N": 200,
+      "atypical": 0.05,
+      "cell_id": "H_gauss_weak_k5.0",
+      "corr": 0.0,
+      "experiment": "H",
+      "innovation": "gauss",
+      "k": 5.0,
+      "lengths": [
+        100,
+        150,
+        200,
+        300,
+        400
+      ],
+      "m": 1000,
+      "reps": 200,
+      "rho": 0.3,
+      "tau_a": 0.3,
+      "tau_c": 0.1
+    },
+    {
+      "N": 200,
+      "atypical": 0.05,
+      "cell_id": "H_gauss_moderate_k5.0",
+      "corr": 0.0,
+      "experiment": "H",
+      "innovation": "gauss",
+      "k": 5.0,
+      "lengths": [
+        100,
+        150,
+        200,
+        300,
+        400
+      ],
+      "m": 1000,
+      "reps": 200,
+      "rho": 0.3,
+      "tau_a": 0.75,
+      "tau_c": 0.25
+    },
+    {
+      "N": 200,
+      "atypical": 0.05,
+      "cell_id": "H_gauss_strong_k5.0",
+      "corr": 0.0,
+      "experiment": "H",
+      "innovation": "gauss",
+      "k": 5.0,
+      "lengths": [
+        100,
+        150,
+        200,
+        300,
+        400
+      ],
+      "m": 1000,
+      "reps": 200,
+      "rho": 0.3,
+      "tau_a": 1.25,
+      "tau_c": 0.4
+    },
+    {
+      "N": 200,
+      "atypical": 0.05,
+      "cell_id": "H_gauss_volatility_k5.0",
+      "corr": 0.0,
+      "experiment": "H",
+      "innovation": "gauss",
+      "k": 5.0,
+      "lengths": [
+        100,
+        150,
+        200,
+        300,
+        400
+      ],
+      "m": 1000,
+      "reps": 200,
+      "rho": 0.3,
+      "tau_a": 0.0,
+      "tau_c": 0.4
+    },
+    {
+      "N": 200,
+      "atypical": 0.05,
+      "cell_id": "H_gauss_correlated_k5.0",
+      "corr": -0.4,
+      "experiment": "H",
+      "innovation": "gauss",
+      "k": 5.0,
+      "lengths": [
+        100,
+        150,
+        200,
+        300,
+        400
+      ],
+      "m": 1000,
+      "reps": 200,
+      "rho": 0.3,
+      "tau_a": 1.25,
+      "tau_c": 0.4
+    },
+    {
+      "N": 200,
+      "atypical": 0.05,
+      "cell_id": "H_gauss_moderate_k3.0",
+      "corr": 0.0,
+      "experiment": "H",
+      "innovation": "gauss",
+      "k": 3.0,
+      "lengths": [
+        100,
+        150,
+        200,
+        300,
+        400
+      ],
+      "m": 1000,
+      "reps": 200,
+      "rho": 0.3,
+      "tau_a": 0.75,
+      "tau_c": 0.25
+    },
+    {
+      "N": 200,
+      "atypical": 0.05,
+      "cell_id": "H_gauss_moderate_k3.5",
+      "corr": 0.0,
+      "experiment": "H",
+      "innovation": "gauss",
+      "k": 3.5,
+      "lengths": [
+        100,
+        150,
+        200,
+        300,
+        400
+      ],
+      "m": 1000,
+      "reps": 200,
+      "rho": 0.3,
+      "tau_a": 0.75,
+      "tau_c": 0.25
+    },
+    {
+      "N": 200,
+      "atypical": 0.05,
+      "cell_id": "H_gauss_moderate_k4.0",
+      "corr": 0.0,
+      "experiment": "H",
+      "innovation": "gauss",
+      "k": 4.0,
+      "lengths": [
+        100,
+        150,
+        200,
+        300,
+        400
+      ],
+      "m": 1000,
+      "reps": 200,
+      "rho": 0.3,
+      "tau_a": 0.75,
+      "tau_c": 0.25
+    },
+    {
+      "N": 200,
+      "atypical": 0.05,
+      "cell_id": "H_gauss_moderate_k4.5",
+      "corr": 0.0,
+      "experiment": "H",
+      "innovation": "gauss",
+      "k": 4.5,
+      "lengths": [
+        100,
+        150,
+        200,
+        300,
+        400
+      ],
+      "m": 1000,
+      "reps": 200,
+      "rho": 0.3,
+      "tau_a": 0.75,
+      "tau_c": 0.25
+    },
+    {
+      "N": 200,
+      "atypical": 0.05,
+      "cell_id": "H_gauss_moderate_k6.0",
+      "corr": 0.0,
+      "experiment": "H",
+      "innovation": "gauss",
+      "k": 6.0,
+      "lengths": [
+        100,
+        150,
+        200,
+        300,
+        400
+      ],
+      "m": 1000,
+      "reps": 200,
+      "rho": 0.3,
+      "tau_a": 0.75,
+      "tau_c": 0.25
+    },
+    {
+      "N": 200,
+      "atypical": 0.0,
+      "cell_id": "H_gauss_moderate_nobody_atypical",
+      "corr": 0.0,
+      "experiment": "H",
+      "innovation": "gauss",
+      "k": 5.0,
+      "lengths": [
+        100,
+        150,
+        200,
+        300,
+        400
+      ],
+      "m": 1000,
+      "reps": 1000,
+      "rho": 0.3,
+      "tau_a": 0.75,
+      "tau_c": 0.25
+    },
+    {
+      "N": 200,
+      "atypical": 0.05,
+      "cell_id": "H_t5_weak_k5.0",
+      "corr": 0.0,
+      "experiment": "H",
+      "innovation": "t5",
+      "k": 5.0,
+      "lengths": [
+        100,
+        150,
+        200,
+        300,
+        400
+      ],
+      "m": 1000,
+      "reps": 200,
+      "rho": 0.3,
+      "tau_a": 0.3,
+      "tau_c": 0.1
+    },
+    {
+      "N": 200,
+      "atypical": 0.05,
+      "cell_id": "H_t5_moderate_k5.0",
+      "corr": 0.0,
+      "experiment": "H",
+      "innovation": "t5",
+      "k": 5.0,
+      "lengths": [
+        100,
+        150,
+        200,
+        300,
+        400
+      ],
+      "m": 1000,
+      "reps": 200,
+      "rho": 0.3,
+      "tau_a": 0.75,
+      "tau_c": 0.25
+    },
+    {
+      "N": 200,
+      "atypical": 0.05,
+      "cell_id": "H_t5_strong_k5.0",
+      "corr": 0.0,
+      "experiment": "H",
+      "innovation": "t5",
+      "k": 5.0,
+      "lengths": [
+        100,
+        150,
+        200,
+        300,
+        400
+      ],
+      "m": 1000,
+      "reps": 200,
+      "rho": 0.3,
+      "tau_a": 1.25,
+      "tau_c": 0.4
+    },
+    {
+      "N": 200,
+      "atypical": 0.05,
+      "cell_id": "H_t5_volatility_k5.0",
+      "corr": 0.0,
+      "experiment": "H",
+      "innovation": "t5",
+      "k": 5.0,
+      "lengths": [
+        100,
+        150,
+        200,
+        300,
+        400
+      ],
+      "m": 1000,
+      "reps": 200,
+      "rho": 0.3,
+      "tau_a": 0.0,
+      "tau_c": 0.4
+    },
+    {
+      "N": 200,
+      "atypical": 0.05,
+      "cell_id": "H_t5_correlated_k5.0",
+      "corr": -0.4,
+      "experiment": "H",
+      "innovation": "t5",
+      "k": 5.0,
+      "lengths": [
+        100,
+        150,
+        200,
+        300,
+        400
+      ],
+      "m": 1000,
+      "reps": 200,
+      "rho": 0.3,
+      "tau_a": 1.25,
+      "tau_c": 0.4
+    },
+    {
+      "N": 200,
+      "atypical": 0.05,
+      "cell_id": "H_t5_moderate_k3.0",
+      "corr": 0.0,
+      "experiment": "H",
+      "innovation": "t5",
+      "k": 3.0,
+      "lengths": [
+        100,
+        150,
+        200,
+        300,
+        400
+      ],
+      "m": 1000,
+      "reps": 200,
+      "rho": 0.3,
+      "tau_a": 0.75,
+      "tau_c": 0.25
+    },
+    {
+      "N": 200,
+      "atypical": 0.05,
+      "cell_id": "H_t5_moderate_k3.5",
+      "corr": 0.0,
+      "experiment": "H",
+      "innovation": "t5",
+      "k": 3.5,
+      "lengths": [
+        100,
+        150,
+        200,
+        300,
+        400
+      ],
+      "m": 1000,
+      "reps": 200,
+      "rho": 0.3,
+      "tau_a": 0.75,
+      "tau_c": 0.25
+    },
+    {
+      "N": 200,
+      "atypical": 0.05,
+      "cell_id": "H_t5_moderate_k4.0",
+      "corr": 0.0,
+      "experiment": "H",
+      "innovation": "t5",
+      "k": 4.0,
+      "lengths": [
+        100,
+        150,
+        200,
+        300,
+        400
+      ],
+      "m": 1000,
+      "reps": 200,
+      "rho": 0.3,
+      "tau_a": 0.75,
+      "tau_c": 0.25
+    },
+    {
+      "N": 200,
+      "atypical": 0.05,
+      "cell_id": "H_t5_moderate_k4.5",
+      "corr": 0.0,
+      "experiment": "H",
+      "innovation": "t5",
+      "k": 4.5,
+      "lengths": [
+        100,
+        150,
+        200,
+        300,
+        400
+      ],
+      "m": 1000,
+      "reps": 200,
+      "rho": 0.3,
+      "tau_a": 0.75,
+      "tau_c": 0.25
+    },
+    {
+      "N": 200,
+      "atypical": 0.05,
+      "cell_id": "H_t5_moderate_k6.0",
+      "corr": 0.0,
+      "experiment": "H",
+      "innovation": "t5",
+      "k": 6.0,
+      "lengths": [
+        100,
+        150,
+        200,
+        300,
+        400
+      ],
+      "m": 1000,
+      "reps": 200,
+      "rho": 0.3,
+      "tau_a": 0.75,
+      "tau_c": 0.25
+    },
+    {
+      "N": 200,
+      "atypical": 0.0,
+      "cell_id": "H_t5_moderate_nobody_atypical",
+      "corr": 0.0,
+      "experiment": "H",
+      "innovation": "t5",
+      "k": 5.0,
+      "lengths": [
+        100,
+        150,
+        200,
+        300,
+        400
+      ],
+      "m": 1000,
+      "reps": 1000,
+      "rho": 0.3,
+      "tau_a": 0.75,
+      "tau_c": 0.25
+    },
+    {
+      "N": 200,
+      "atypical": 0.0,
+      "cell_id": "H_app_nobody_atypical",
+      "corr": 0.0,
+      "experiment": "H",
+      "innovation": "t5",
+      "k": 5.0,
+      "lengths": [
+        144
+      ],
+      "m": 1000,
+      "reps": 1000,
+      "rho": 0.83,
+      "tau_a": 2.9,
+      "tau_c": 0.42
+    },
+    {
+      "N": 200,
+      "atypical": 0.05,
+      "cell_id": "H_app_k4.0",
+      "corr": 0.0,
+      "experiment": "H",
+      "innovation": "t5",
+      "k": 4.0,
+      "lengths": [
+        144
+      ],
+      "m": 1000,
+      "reps": 200,
+      "rho": 0.83,
+      "tau_a": 2.9,
+      "tau_c": 0.42
+    },
+    {
+      "N": 200,
+      "atypical": 0.05,
+      "cell_id": "H_app_k6.0",
+      "corr": 0.0,
+      "experiment": "H",
+      "innovation": "t5",
+      "k": 6.0,
+      "lengths": [
+        144
+      ],
+      "m": 1000,
+      "reps": 200,
+      "rho": 0.83,
+      "tau_a": 2.9,
+      "tau_c": 0.42
+    }
+  ],
+  "experiment": "H",
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.17.1",
+    "torch": "2.2.2"
+  },
+  "python": "3.11.18",
+  "qs": [
+    0.05,
+    0.1
+  ],
+  "seed_entropy": 20261107,
+  "streams": [
+    2129362661,
+    2340514113,
+    2320084178,
+    4139904215
+  ],
+  "working_level": {
+    "PL": 0.9,
+    "TS": 0.9,
+    "TS8": 0.8
+  }
+}

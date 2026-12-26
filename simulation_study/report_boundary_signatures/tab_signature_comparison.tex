@@ -1,0 +1,17 @@
+\begin{table}[p]
+\centering
+\caption{Signature estimation and repeatability in a learned-baseline experiment with series of 24 epochs, $q=0.05$. Entries are means (Monte Carlo standard errors). Loss is the mean $\mathcal I_i(\widehat a_i-a_i)^2+2\nu_i(\widehat c_i-c_i)^2$. Change uses the same weights for squared differences between repeated signatures. Networks, patient covariates and effects are fixed between repeats; outcome innovations and the calibration cohort are regenerated. Jaccard overlap (\%) excludes pairs of empty sets: 298--299 valid repetitions for Gaussian data and 298 for $t_5$. NS-BH reports unshrunken estimates on its selected set.}
+\label{tab:signature-comparison}
+\setstretch{1.25}\setlength{\tabcolsep}{2pt}\footnotesize
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xlrrrrr@{}}
+\toprule
+Law & Method & All loss & Nonnull loss & Null loss & Change & Jaccard\\
+\midrule
+Gaussian & NS-GS & 0.918 (0.012) & 9.437 (0.035) & $<0.001$ ($<0.001$) & 0.022 (0.001) & 19.7 (0.9)\\
+Gaussian & NS-BH & 0.809 (0.012) & 8.051 (0.077) & 0.032 (0.004) & 0.901 (0.022) & 20.4 (0.9)\\
+$t_5$ & NS-GS & 0.958 (0.012) & 9.241 (0.035) & $<0.001$ ($<0.001$) & 0.030 (0.001) & 23.2 (0.9)\\
+$t_5$ & NS-BH & 0.917 (0.014) & 8.422 (0.068) & 0.051 (0.006) & 1.100 (0.029) & 23.7 (0.9)\\
+\bottomrule
+\end{tabularx}
+\end{table}
+

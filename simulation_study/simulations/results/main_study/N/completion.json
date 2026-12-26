@@ -1,0 +1,10 @@
+{
+  "cells": 15,
+  "complete": true,
+  "failed_batches": [],
+  "minimum_replicates_per_cell": 200,
+  "planned_cells": 15,
+  "planned_replications": 3000,
+  "replications": 3000,
+  "rows": 120000
+}

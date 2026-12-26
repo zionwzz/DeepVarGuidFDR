@@ -1,0 +1,433 @@
+\begingroup\setstretch{1.1}\footnotesize\setlength{\tabcolsep}{2.1pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{2.15cm}rrrrrrrrrrr@{}}
+\caption{Main study, performance and robustness, $q=0.05$: signal strength $r=2$, 500 repetitions, all-null cells 2000. A is the GS FDR of analytic calibration and PL that of the second stage applied to the analytic pair. TS$_q$ is the GS FDR of the two-stage pair at the level $q$, without the margin. GS FDR is given with its Monte Carlo standard error; BH FDR and GS power (\%) follow. Benchmark is GS on the exact pair. BH power differs from GS power by at most 0.4 percentage points in any cell and is in the result files.}\label{tab:ms-robustness-5}\\
+\toprule
+ &  &  &  & \multicolumn{3}{c}{First stage only} & \multicolumn{3}{c}{Two-stage} & \multicolumn{2}{c}{Benchmark}\\
+\cmidrule(lr){5-7}\cmidrule(lr){8-10}\cmidrule(lr){11-12}
+Setting & A & PL & TS$_q$ & GS FDR & BH FDR & Power & GS FDR & BH FDR & Power & GS FDR & Power\\
+\midrule\endfirsthead
+\multicolumn{12}{l}{\textit{Continued}}\\
+\toprule
+ &  &  &  & \multicolumn{3}{c}{First stage only} & \multicolumn{3}{c}{Two-stage} & \multicolumn{2}{c}{Benchmark}\\
+\cmidrule(lr){5-7}\cmidrule(lr){8-10}\cmidrule(lr){11-12}
+Setting & A & PL & TS$_q$ & GS FDR & BH FDR & Power & GS FDR & BH FDR & Power & GS FDR & Power\\
+\midrule\endhead
+\bottomrule\endfoot
+Gaussian, correct model & 4.6 & 3.9 & 4.4 & 4.4 (0.1) & 4.4 & 98.0 & 3.9 (0.1) & 3.9 & 97.8 & 4.6 & 98.2\\
+$t_5$ innovations & 45.1 & 12.0 & 4.0 & 4.5 (0.1) & 4.5 & 91.5 & 3.6 (0.1) & 3.6 & 90.2 & 4.3 & 91.8\\
+Skewed ($\chi^2_4$) innovations & 42.8 & 5.1 & 5.0 & 4.1 (0.1) & 4.1 & 95.5 & 4.5 (0.1) & 4.5 & 95.2 & 4.4 & 96.2\\
+Contaminated normal & 50.8 & 5.1 & 4.3 & 5.0 (0.1) & 5.0 & 93.9 & 3.9 (0.1) & 3.9 & 93.0 & 4.8 & 94.2\\
+Mean network $+0.05\sigma$ & 8.7 & 3.8 & 4.2 & 4.5 (0.1) & 4.5 & 98.2 & 3.8 (0.1) & 3.8 & 97.9 & 4.5 & 98.3\\
+Scale network $-3\%$ & 12.9 & 3.8 & 4.3 & 4.4 (0.1) & 4.4 & 98.1 & 3.8 (0.1) & 3.8 & 98.0 & 4.6 & 98.3\\
+$t_5$, both network errors & 54.9 & 11.6 & 3.9 & 4.6 (0.1) & 4.6 & 92.0 & 3.5 (0.1) & 3.5 & 90.4 & 4.4 & 92.2\\
+AR(1) estimated & 4.4 & 3.8 & 4.2 & 4.3 (0.1) & 4.3 & 97.9 & 3.8 (0.1) & 3.8 & 97.7 & 4.4 & 98.2\\
+$t_5$, AR(1) estimated & 45.1 & 11.7 & 4.1 & 4.6 (0.1) & 4.6 & 91.6 & 3.7 (0.1) & 3.7 & 90.2 & 4.4 & 91.9\\
+$t_5$, 30\% nonnull calib. & 44.9 & 11.1 & 4.0 & 4.9 (0.1) & 4.9 & 91.5 & 3.6 (0.1) & 3.6 & 89.9 & 4.6 & 91.8\\
+AR(1) ignored & 26.3 & 4.7 & 5.1 & 26.6 (0.2) & 26.7 & 99.0 & 4.6 (0.1) & 4.6 & 95.9 & 4.5 & 98.3\\
+Patient mean error, SD $0.5n_i^{-1/2}$ & 6.3 & 3.7 & 4.2 & 6.2 (0.1) & 6.2 & 97.9 & 3.7 (0.1) & 3.7 & 96.8 & 4.5 & 98.3\\
+Patient mean error, SD $n_i^{-1/2}$ & 14.7 & 4.0 & 4.5 & 14.8 (0.2) & 14.8 & 97.0 & 4.0 (0.1) & 4.0 & 91.1 & 4.6 & 98.2\\
+Gaussian, all null & 5.4 & 4.6 & 5.1 & 4.7 (0.5) & 4.8 & -- & 4.6 (0.5) & 4.8 & -- & 5.4 & --\\
+$t_5$, all null & 100.0 & 95.2 & 5.3 & 5.9 (0.5) & 5.9 & -- & 4.7 (0.5) & 4.7 & -- & 5.5 & --\\
+\end{longtable}\endgroup
+
+\begingroup\setstretch{1.1}\footnotesize\setlength{\tabcolsep}{2.5pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{2.3cm}lrrrrrrrrrr@{}}
+\caption{Main study, signal strength, $q=0.05$: 500 repetitions per row; A and TS$_q$ as in Table~\ref{tab:ms-robustness-5}; the patient-specific mean error has standard deviation $n_i^{-1/2}$. GS FDR is given with its Monte Carlo standard error; BH FDR and GS power (\%) follow. Benchmark is GS on the exact pair. BH power differs from GS power by at most 0.4 percentage points in any cell and is in the result files.}\label{tab:ms-strength-5}\\
+\toprule
+ &  &  &  & \multicolumn{3}{c}{First stage only} & \multicolumn{3}{c}{Two-stage} & \multicolumn{2}{c}{Benchmark}\\
+\cmidrule(lr){5-7}\cmidrule(lr){8-10}\cmidrule(lr){11-12}
+Condition & $r$ & A & TS$_q$ & GS FDR & BH FDR & Power & GS FDR & BH FDR & Power & GS FDR & Power\\
+\midrule\endfirsthead
+\multicolumn{12}{l}{\textit{Continued}}\\
+\toprule
+ &  &  &  & \multicolumn{3}{c}{First stage only} & \multicolumn{3}{c}{Two-stage} & \multicolumn{2}{c}{Benchmark}\\
+\cmidrule(lr){5-7}\cmidrule(lr){8-10}\cmidrule(lr){11-12}
+Condition & $r$ & A & TS$_q$ & GS FDR & BH FDR & Power & GS FDR & BH FDR & Power & GS FDR & Power\\
+\midrule\endhead
+\bottomrule\endfoot
+Gaussian, correct & 0.5 & 4.7 & 2.4 & 4.4 (0.2) & 4.6 & 16.3 & 2.2 (0.2) & 2.2 & 9.6 & 4.7 & 17.7\\
+ & 1 & 4.7 & 3.7 & 4.5 (0.1) & 4.5 & 67.4 & 3.3 (0.1) & 3.3 & 62.5 & 4.7 & 68.8\\
+ & 1.5 & 4.5 & 4.1 & 4.5 (0.1) & 4.5 & 91.4 & 3.7 (0.1) & 3.7 & 90.2 & 4.5 & 92.0\\
+ & 2 & 4.6 & 4.4 & 4.5 (0.1) & 4.5 & 98.1 & 4.0 (0.1) & 4.0 & 97.8 & 4.6 & 98.3\\
+ & 2.5 & 4.3 & 4.3 & 4.2 (0.1) & 4.2 & 99.6 & 3.9 (0.1) & 3.9 & 99.6 & 4.3 & 99.7\\
+ & 3 & 4.4 & 4.3 & 4.2 (0.1) & 4.2 & 99.9 & 3.9 (0.1) & 3.9 & 99.9 & 4.4 & 99.9\\
+$t_5$ & 0.5 & 61.4 & 2.2 & 4.7 (0.3) & 5.0 & 11.8 & 2.0 (0.2) & 2.1 & 5.6 & 4.5 & 11.5\\
+ & 1 & 50.2 & 3.2 & 4.7 (0.1) & 4.7 & 55.1 & 2.9 (0.1) & 2.9 & 48.3 & 4.5 & 55.3\\
+ & 1.5 & 46.2 & 3.7 & 4.7 (0.1) & 4.7 & 80.8 & 3.3 (0.1) & 3.3 & 77.2 & 4.5 & 81.0\\
+ & 2 & 44.9 & 4.0 & 4.7 (0.1) & 4.7 & 91.8 & 3.7 (0.1) & 3.7 & 90.5 & 4.6 & 92.0\\
+ & 2.5 & 44.6 & 4.3 & 4.9 (0.1) & 4.9 & 96.3 & 3.9 (0.1) & 3.9 & 95.7 & 4.7 & 96.4\\
+ & 3 & 44.4 & 4.4 & 4.7 (0.1) & 4.7 & 98.5 & 3.9 (0.1) & 3.9 & 98.3 & 4.5 & 98.6\\
+AR(1) ignored & 0.5 & 32.5 & 3.8 & 33.0 (0.3) & 33.0 & 48.0 & 3.2 (0.3) & 3.5 & 8.3 & 4.5 & 17.5\\
+ & 1 & 27.2 & 4.5 & 27.7 (0.2) & 27.7 & 84.2 & 4.1 (0.1) & 4.1 & 54.9 & 4.6 & 69.0\\
+ & 1.5 & 26.7 & 4.7 & 27.0 (0.2) & 27.0 & 95.9 & 4.3 (0.1) & 4.3 & 84.9 & 4.7 & 92.0\\
+ & 2 & 26.3 & 5.3 & 26.5 (0.2) & 26.5 & 99.0 & 4.8 (0.1) & 4.8 & 95.9 & 4.5 & 98.4\\
+ & 2.5 & 26.2 & 5.2 & 26.4 (0.2) & 26.4 & 99.7 & 4.7 (0.1) & 4.7 & 98.9 & 4.5 & 99.6\\
+ & 3 & 26.2 & 5.4 & 26.4 (0.2) & 26.4 & 100.0 & 4.9 (0.1) & 4.9 & 99.8 & 4.6 & 100.0\\
+Patient mean error & 0.5 & 20.8 & 3.1 & 21.2 (0.4) & 21.3 & 24.0 & 2.4 (0.3) & 2.7 & 5.4 & 4.8 & 17.5\\
+ & 1 & 15.9 & 3.6 & 16.1 (0.2) & 16.1 & 68.4 & 3.2 (0.1) & 3.2 & 45.0 & 4.5 & 68.8\\
+ & 1.5 & 15.1 & 4.1 & 15.2 (0.2) & 15.2 & 89.8 & 3.7 (0.1) & 3.7 & 77.3 & 4.5 & 91.9\\
+ & 2 & 14.7 & 4.5 & 14.7 (0.2) & 14.7 & 97.1 & 4.1 (0.1) & 4.1 & 91.7 & 4.5 & 98.3\\
+ & 2.5 & 14.5 & 4.3 & 14.7 (0.2) & 14.7 & 99.3 & 3.9 (0.1) & 3.9 & 97.0 & 4.4 & 99.7\\
+ & 3 & 14.4 & 4.7 & 14.4 (0.1) & 14.4 & 99.8 & 4.3 (0.1) & 4.3 & 98.9 & 4.4 & 99.9\\
+\end{longtable}\endgroup
+
+\begingroup\setstretch{1.1}\footnotesize\setlength{\tabcolsep}{1.9pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{1.7cm}llrrrrrrrrrr@{}}
+\caption{Main study, cohort sizes, $q=0.05$: signal strength $r=2$, 500 repetitions per row; A and TS$_q$ as in Table~\ref{tab:ms-robustness-5}; the patient-specific mean error has standard deviation $n_i^{-1/2}$. GS FDR is given with its Monte Carlo standard error; BH FDR and GS power (\%) follow. Benchmark is GS on the exact pair. BH power differs from GS power by at most 0.4 percentage points in any cell and is in the result files.}\label{tab:ms-sizes-5}\\
+\toprule
+ &  &  &  &  & \multicolumn{3}{c}{First stage only} & \multicolumn{3}{c}{Two-stage} & \multicolumn{2}{c}{Benchmark}\\
+\cmidrule(lr){6-8}\cmidrule(lr){9-11}\cmidrule(lr){12-13}
+Condition & $m$ & $N$ & A & TS$_q$ & GS FDR & BH FDR & Power & GS FDR & BH FDR & Power & GS FDR & Power\\
+\midrule\endfirsthead
+\multicolumn{13}{l}{\textit{Continued}}\\
+\toprule
+ &  &  &  &  & \multicolumn{3}{c}{First stage only} & \multicolumn{3}{c}{Two-stage} & \multicolumn{2}{c}{Benchmark}\\
+\cmidrule(lr){6-8}\cmidrule(lr){9-11}\cmidrule(lr){12-13}
+Condition & $m$ & $N$ & A & TS$_q$ & GS FDR & BH FDR & Power & GS FDR & BH FDR & Power & GS FDR & Power\\
+\midrule\endhead
+\bottomrule\endfoot
+Gaussian, correct & 500 & 100 & 4.5 & 4.3 & 4.7 (0.1) & 4.7 & 96.2 & 3.8 (0.1) & 3.9 & 95.6 & 4.5 & 96.7\\
+ & 1000 & 200 & 4.4 & 4.3 & 4.3 (0.1) & 4.4 & 98.0 & 3.8 (0.1) & 3.8 & 97.8 & 4.4 & 98.2\\
+ & 2000 & 500 & 4.4 & 4.3 & 4.2 (0.1) & 4.2 & 99.0 & 3.9 (0.1) & 3.9 & 99.0 & 4.4 & 99.1\\
+AR(1) ignored & 500 & 100 & 26.2 & 4.8 & 27.8 (0.3) & 27.8 & 98.1 & 4.3 (0.1) & 4.3 & 92.0 & 4.3 & 96.7\\
+ & 1000 & 200 & 26.3 & 5.1 & 26.5 (0.2) & 26.5 & 98.9 & 4.6 (0.1) & 4.6 & 95.8 & 4.5 & 98.1\\
+ & 2000 & 500 & 26.2 & 5.2 & 25.8 (0.1) & 25.8 & 99.4 & 4.7 (0.1) & 4.7 & 97.7 & 4.6 & 99.1\\
+Patient mean error & 500 & 100 & 14.8 & 4.1 & 15.8 (0.2) & 15.8 & 95.1 & 3.7 (0.1) & 3.7 & 86.0 & 4.5 & 96.5\\
+ & 1000 & 200 & 14.8 & 4.5 & 14.8 (0.2) & 14.9 & 97.1 & 4.0 (0.1) & 4.0 & 91.4 & 4.5 & 98.2\\
+ & 2000 & 500 & 14.8 & 4.6 & 14.4 (0.1) & 14.4 & 98.3 & 4.2 (0.1) & 4.2 & 94.5 & 4.5 & 99.1\\
+\end{longtable}\endgroup
+
+\begingroup\setstretch{1.1}\footnotesize\setlength{\tabcolsep}{2.5pt}
+\begin{longtable}{@{}llrrrrrrrrr@{}}
+\caption{Main study, contamination of the calibration cohort, $q=0.05$: $t_5$ innovations, signal strength $r=2$, 500 repetitions per row. Patterns: M mixed departures with balanced signs; L level shifts, V volatility and J joint departures with 90\% positive signs. The second column is the percentage of nonnull calibration patients; TS$_q$ as in Table~\ref{tab:ms-robustness-5}. GS FDR is given with its Monte Carlo standard error; BH FDR and GS power (\%) follow. Benchmark is GS on the exact pair. BH power differs from GS power by at most 0.4 percentage points in any cell and is in the result files.}\label{tab:ms-contamination-5}\\
+\toprule
+ &  &  & \multicolumn{3}{c}{First stage only} & \multicolumn{3}{c}{Two-stage} & \multicolumn{2}{c}{Benchmark}\\
+\cmidrule(lr){4-6}\cmidrule(lr){7-9}\cmidrule(lr){10-11}
+Pattern & \% & TS$_q$ & GS FDR & BH FDR & Power & GS FDR & BH FDR & Power & GS FDR & Power\\
+\midrule\endfirsthead
+\multicolumn{11}{l}{\textit{Continued}}\\
+\toprule
+ &  &  & \multicolumn{3}{c}{First stage only} & \multicolumn{3}{c}{Two-stage} & \multicolumn{2}{c}{Benchmark}\\
+\cmidrule(lr){4-6}\cmidrule(lr){7-9}\cmidrule(lr){10-11}
+Pattern & \% & TS$_q$ & GS FDR & BH FDR & Power & GS FDR & BH FDR & Power & GS FDR & Power\\
+\midrule\endhead
+\bottomrule\endfoot
+Clean &  & 4.2 & 4.7 (0.1) & 4.7 & 91.6 & 3.8 (0.1) & 3.8 & 90.3 & 4.6 & 91.8\\
+M & 10 & 4.2 & 4.7 (0.1) & 4.7 & 91.7 & 3.8 (0.1) & 3.8 & 90.4 & 4.6 & 91.9\\
+M & 20 & 3.9 & 4.6 (0.1) & 4.6 & 91.5 & 3.5 (0.1) & 3.5 & 90.0 & 4.5 & 91.7\\
+M & 30 & 3.9 & 4.8 (0.1) & 4.8 & 91.6 & 3.5 (0.1) & 3.5 & 90.0 & 4.5 & 91.8\\
+L & 10 & 4.1 & 4.8 (0.1) & 4.8 & 91.5 & 3.7 (0.1) & 3.7 & 90.3 & 4.4 & 91.7\\
+L & 20 & 4.0 & 5.7 (0.1) & 5.7 & 91.6 & 3.6 (0.1) & 3.6 & 90.2 & 4.5 & 91.9\\
+L & 30 & 4.3 & 8.7 (0.2) & 8.7 & 91.8 & 3.9 (0.1) & 3.9 & 90.5 & 4.6 & 92.1\\
+V & 10 & 3.8 & 4.5 (0.1) & 4.5 & 91.4 & 3.5 (0.1) & 3.5 & 90.2 & 4.3 & 91.8\\
+V & 20 & 4.1 & 5.7 (0.1) & 5.7 & 91.1 & 3.7 (0.1) & 3.7 & 89.9 & 4.6 & 91.8\\
+V & 30 & 3.8 & 8.5 (0.2) & 8.5 & 89.9 & 3.4 (0.1) & 3.4 & 88.9 & 4.5 & 91.6\\
+J & 10 & 3.9 & 4.8 (0.1) & 4.8 & 91.7 & 3.4 (0.1) & 3.4 & 90.1 & 4.4 & 91.9\\
+J & 20 & 3.8 & 6.8 (0.1) & 6.8 & 91.2 & 3.4 (0.1) & 3.4 & 89.5 & 4.6 & 92.2\\
+J & 30 & 3.4 & 12.0 (0.2) & 12.0 & 89.9 & 3.1 (0.1) & 3.1 & 88.0 & 4.6 & 91.6\\
+\end{longtable}\endgroup
+
+\begingroup\setstretch{1.1}\footnotesize\setlength{\tabcolsep}{1.9pt}
+\begin{longtable}{@{}llrrrrrrrrrrr@{}}
+\caption{Main study, SiLU training sizes, $q=0.05$: signal strength $r=2$, 200 independent fits per cell. G Gaussian short, GL Gaussian long, T short $t_5$ trajectories; A, PL and TS$_q$ as in Table~\ref{tab:ms-robustness-5}. GS FDR is given with its Monte Carlo standard error; BH FDR and GS power (\%) follow. Benchmark is GS on the exact pair. BH power differs from GS power by at most 0.4 percentage points in any cell and is in the result files.}\label{tab:ms-neural-5}\\
+\toprule
+ &  &  &  &  & \multicolumn{3}{c}{First stage only} & \multicolumn{3}{c}{Two-stage} & \multicolumn{2}{c}{Benchmark}\\
+\cmidrule(lr){6-8}\cmidrule(lr){9-11}\cmidrule(lr){12-13}
+Setting & $M_{\rm tr}$ & A & PL & TS$_q$ & GS FDR & BH FDR & Power & GS FDR & BH FDR & Power & GS FDR & Power\\
+\midrule\endfirsthead
+\multicolumn{13}{l}{\textit{Continued}}\\
+\toprule
+ &  &  &  &  & \multicolumn{3}{c}{First stage only} & \multicolumn{3}{c}{Two-stage} & \multicolumn{2}{c}{Benchmark}\\
+\cmidrule(lr){6-8}\cmidrule(lr){9-11}\cmidrule(lr){12-13}
+Setting & $M_{\rm tr}$ & A & PL & TS$_q$ & GS FDR & BH FDR & Power & GS FDR & BH FDR & Power & GS FDR & Power\\
+\midrule\endhead
+\bottomrule\endfoot
+G & 100 & 15.6 & 3.9 & 4.2 & 12.1 (0.5) & 12.1 & 96.4 & 3.7 (0.2) & 3.7 & 91.7 & 4.6 & 98.2\\
+G & 200 & 10.2 & 3.7 & 4.1 & 8.5 (0.2) & 8.5 & 96.7 & 3.7 (0.2) & 3.7 & 93.9 & 4.6 & 98.0\\
+G & 400 & 8.4 & 3.6 & 4.1 & 6.8 (0.2) & 6.8 & 97.2 & 3.7 (0.2) & 3.7 & 95.6 & 4.7 & 98.3\\
+G & 800 & 6.1 & 3.8 & 4.2 & 4.9 (0.2) & 4.9 & 97.4 & 3.8 (0.2) & 3.8 & 96.7 & 4.5 & 98.1\\
+G & 1600 & 5.0 & 3.6 & 4.1 & 4.2 (0.1) & 4.2 & 97.4 & 3.6 (0.2) & 3.6 & 97.1 & 4.4 & 98.1\\
+GL & 100 & 25.6 & 3.5 & 3.9 & 21.1 (0.9) & 21.1 & 96.9 & 3.5 (0.2) & 3.5 & 85.9 & 4.4 & 98.3\\
+GL & 200 & 16.1 & 3.4 & 3.7 & 11.8 (0.6) & 11.8 & 97.3 & 3.4 (0.2) & 3.4 & 92.4 & 4.7 & 98.4\\
+GL & 400 & 9.7 & 3.5 & 3.9 & 7.0 (0.3) & 7.0 & 97.7 & 3.5 (0.2) & 3.5 & 96.0 & 4.5 & 98.3\\
+GL & 800 & 7.5 & 3.7 & 4.2 & 6.2 (0.2) & 6.2 & 98.0 & 3.7 (0.2) & 3.7 & 96.8 & 4.5 & 98.4\\
+GL & 1600 & 6.2 & 3.5 & 3.9 & 5.4 (0.2) & 5.4 & 97.8 & 3.5 (0.2) & 3.5 & 97.0 & 4.4 & 98.2\\
+T & 100 & 71.3 & 10.6 & 4.0 & 12.5 (0.4) & 12.5 & 90.5 & 3.6 (0.2) & 3.6 & 82.8 & 4.5 & 91.5\\
+T & 200 & 70.8 & 11.0 & 3.8 & 9.5 (0.3) & 9.5 & 90.6 & 3.4 (0.2) & 3.4 & 85.0 & 4.5 & 91.6\\
+T & 400 & 70.5 & 10.7 & 3.9 & 7.8 (0.3) & 7.8 & 90.9 & 3.4 (0.1) & 3.5 & 87.1 & 4.4 & 91.7\\
+T & 800 & 70.0 & 11.0 & 4.1 & 6.0 (0.2) & 6.0 & 90.8 & 3.6 (0.2) & 3.6 & 88.5 & 4.5 & 91.6\\
+T & 1600 & 69.4 & 10.6 & 4.0 & 4.8 (0.2) & 4.8 & 91.2 & 3.6 (0.2) & 3.6 & 89.3 & 4.4 & 91.8\\
+\end{longtable}\endgroup
+
+\begingroup\setstretch{1.1}\footnotesize\setlength{\tabcolsep}{2.5pt}
+\begin{longtable}{@{}lllrrrrrrrrrr@{}}
+\caption{Main study, typical patients that differ (experiment H), $q=0.05$. Offsets: standard deviations of the level and log standard-deviation offsets of every patient, independent except in the rows marked $\dagger$, where their correlation is $-0.4$; $k$: distance of the 5\% nonnull patients from the centre of that law, in its standard deviations (none: no nonnull patient, where the FDR is the probability of any selection). NS is the GS FDR of the first stage and TS$_q$ that of the two-stage pair at the level $q$, without the margin. GS FDR is given with its Monte Carlo standard error; the column BH is the FDR under BH selection; Level and Vol.\ are the percentages of nonnull patients with a level and with a volatility offset that GS selects. Series have 100 to 400 epochs and AR(1) coefficient 0.3, except in the rows marked with an asterisk, which have one series length, 144 epochs, and coefficient 0.83. Rows have 200 repetitions, and those without nonnull patients 1000.}\label{tab:ms-typical-5}\\
+\toprule
+ &  &  &  & \multicolumn{4}{c}{Score-scale reference} &  & \multicolumn{4}{c}{Two-stage}\\
+\cmidrule(lr){5-8}\cmidrule(lr){10-13}
+Innovations & Offsets & $k$ & NS & GS FDR & BH & Level & Vol. & TS$_q$ & GS FDR & BH & Level & Vol.\\
+\midrule\endfirsthead
+\multicolumn{13}{l}{\textit{Continued}}\\
+\toprule
+ &  &  &  & \multicolumn{4}{c}{Score-scale reference} &  & \multicolumn{4}{c}{Two-stage}\\
+\cmidrule(lr){5-8}\cmidrule(lr){10-13}
+Innovations & Offsets & $k$ & NS & GS FDR & BH & Level & Vol. & TS$_q$ & GS FDR & BH & Level & Vol.\\
+\midrule\endhead
+\bottomrule\endfoot
+Gaussian & (0.30, 0.10) & 5 & 92.2 & 23.3 (0.5) & 23.4 & 90.3 & 81.2 & 4.8 & 4.3 (0.2) & 4.4 & 99.9 & 96.3\\
+Gaussian & (0.75, 0.25) & 5 & 94.6 & 30.8 (0.5) & 30.9 & 94.4 & 81.7 & 4.6 & 4.3 (0.2) & 4.3 & 100.0 & 100.0\\
+Gaussian & (1.25, 0.40) & 5 & 94.8 & 33.1 (0.5) & 33.1 & 84.4 & 73.0 & 4.8 & 4.4 (0.2) & 4.4 & 100.0 & 100.0\\
+Gaussian & (0, 0.40) & 5 & 93.6 & 55.8 (0.4) & 55.8 & -- & 72.3 & 4.8 & 4.3 (0.2) & 4.3 & -- & 100.0\\
+Gaussian & (1.25, 0.40)$^\dagger$ & 5 & 94.8 & 34.7 (0.5) & 34.8 & 85.8 & 72.9 & 4.0 & 3.6 (0.2) & 3.6 & 100.0 & 100.0\\
+$t_5$ & (0.30, 0.10) & 5 & 91.9 & 19.9 (0.4) & 19.9 & 88.4 & 73.1 & 5.0 & 4.4 (0.2) & 4.5 & 99.9 & 87.0\\
+$t_5$ & (0.75, 0.25) & 5 & 94.5 & 23.7 (0.4) & 23.8 & 84.1 & 84.1 & 4.3 & 3.9 (0.2) & 3.9 & 100.0 & 100.0\\
+$t_5$ & (1.25, 0.40) & 5 & 94.8 & 23.9 (0.5) & 23.9 & 65.2 & 76.5 & 4.9 & 4.4 (0.2) & 4.4 & 100.0 & 100.0\\
+$t_5$ & (0, 0.40) & 5 & 93.0 & 35.9 (0.5) & 36.0 & -- & 82.5 & 4.7 & 4.1 (0.2) & 4.1 & -- & 100.0\\
+$t_5$ & (1.25, 0.40)$^\dagger$ & 5 & 94.8 & 27.6 (0.5) & 27.6 & 65.8 & 79.1 & 4.3 & 3.8 (0.2) & 3.8 & 100.0 & 100.0\\
+Gaussian & (0.75, 0.25) & 3 & 94.6 & 41.1 (0.7) & 41.2 & 35.3 & 35.0 & 4.5 & 4.5 (1.5) & 4.5 & 0.0 & 0.2\\
+Gaussian & (0.75, 0.25) & 3.5 & 94.6 & 36.4 (0.6) & 36.5 & 53.1 & 55.4 & 1.7 & 1.5 (0.5) & 2.2 & 5.4 & 5.0\\
+Gaussian & (0.75, 0.25) & 4 & 94.6 & 34.1 (0.5) & 34.1 & 72.9 & 67.9 & 5.1 & 4.7 (0.2) & 4.7 & 99.5 & 97.1\\
+Gaussian & (0.75, 0.25) & 4.5 & 94.6 & 32.7 (0.5) & 32.7 & 83.3 & 76.1 & 4.8 & 4.4 (0.2) & 4.4 & 100.0 & 100.0\\
+Gaussian & (0.75, 0.25) & 6 & 94.6 & 30.1 (0.4) & 30.1 & 100.0 & 89.1 & 4.6 & 4.1 (0.2) & 4.1 & 100.0 & 100.0\\
+$t_5$ & (0.75, 0.25) & 3 & 94.5 & 35.3 (0.9) & 35.6 & 25.3 & 25.3 & 4.9 & 4.5 (1.4) & 5.0 & 0.1 & 0.1\\
+$t_5$ & (0.75, 0.25) & 3.5 & 94.5 & 29.2 (0.6) & 29.2 & 45.4 & 44.3 & 5.1 & 5.0 (1.3) & 5.4 & 6.4 & 5.2\\
+$t_5$ & (0.75, 0.25) & 4 & 94.5 & 27.1 (0.5) & 27.2 & 60.8 & 60.4 & 4.8 & 4.3 (0.2) & 4.3 & 99.7 & 92.3\\
+$t_5$ & (0.75, 0.25) & 4.5 & 94.5 & 24.8 (0.5) & 24.8 & 73.1 & 73.5 & 4.8 & 4.4 (0.2) & 4.4 & 100.0 & 99.7\\
+$t_5$ & (0.75, 0.25) & 6 & 94.5 & 23.6 (0.5) & 23.7 & 94.5 & 92.4 & 4.8 & 4.3 (0.2) & 4.3 & 100.0 & 100.0\\
+Gaussian & (0.75, 0.25) & none & 100.0 & 94.6 (0.7) & 95.3 & -- & -- & 4.0 & 3.5 (0.6) & 3.5 & -- & --\\
+$t_5$ & (0.75, 0.25) & none & 100.0 & 86.0 (1.1) & 87.6 & -- & -- & 4.9 & 4.5 (0.7) & 4.7 & -- & --\\
+$t_5$* & (2.9, 0.42) & 4 & 94.8 & 1.2 (0.3) & 1.3 & 0.0 & 38.5 & 5.0 & 4.5 (0.2) & 4.6 & 100.0 & 98.7\\
+$t_5$* & (2.9, 0.42) & 6 & 94.8 & 1.2 (0.2) & 1.4 & 19.6 & 74.6 & 4.6 & 4.2 (0.2) & 4.2 & 100.0 & 100.0\\
+$t_5$* & (2.9, 0.42) & none & 100.0 & 2.5 (0.5) & 2.5 & -- & -- & 4.7 & 4.0 (0.6) & 4.0 & -- & --\\
+\end{longtable}\endgroup
+
+\begingroup\setstretch{1.1}\footnotesize\setlength{\tabcolsep}{2.1pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{2.15cm}rrrrrrrrrrr@{}}
+\caption{Main study, performance and robustness, $q=0.10$: signal strength $r=2$, 500 repetitions, all-null cells 2000. A is the GS FDR of analytic calibration and PL that of the second stage applied to the analytic pair. TS$_q$ is the GS FDR of the two-stage pair at the level $q$, without the margin. GS FDR is given with its Monte Carlo standard error; BH FDR and GS power (\%) follow. Benchmark is GS on the exact pair. BH power differs from GS power by at most 0.4 percentage points in any cell and is in the result files.}\label{tab:ms-robustness-10}\\
+\toprule
+ &  &  &  & \multicolumn{3}{c}{First stage only} & \multicolumn{3}{c}{Two-stage} & \multicolumn{2}{c}{Benchmark}\\
+\cmidrule(lr){5-7}\cmidrule(lr){8-10}\cmidrule(lr){11-12}
+Setting & A & PL & TS$_q$ & GS FDR & BH FDR & Power & GS FDR & BH FDR & Power & GS FDR & Power\\
+\midrule\endfirsthead
+\multicolumn{12}{l}{\textit{Continued}}\\
+\toprule
+ &  &  &  & \multicolumn{3}{c}{First stage only} & \multicolumn{3}{c}{Two-stage} & \multicolumn{2}{c}{Benchmark}\\
+\cmidrule(lr){5-7}\cmidrule(lr){8-10}\cmidrule(lr){11-12}
+Setting & A & PL & TS$_q$ & GS FDR & BH FDR & Power & GS FDR & BH FDR & Power & GS FDR & Power\\
+\midrule\endhead
+\bottomrule\endfoot
+Gaussian, correct model & 9.0 & 7.9 & 8.8 & 8.8 (0.1) & 8.8 & 98.9 & 7.9 (0.1) & 7.9 & 98.8 & 9.0 & 99.0\\
+$t_5$ innovations & 54.3 & 16.4 & 8.1 & 9.3 (0.1) & 9.3 & 94.3 & 7.3 (0.1) & 7.3 & 93.3 & 8.9 & 94.5\\
+Skewed ($\chi^2_4$) innovations & 51.8 & 9.3 & 9.5 & 8.3 (0.1) & 8.3 & 96.7 & 8.7 (0.1) & 8.7 & 96.4 & 9.0 & 97.2\\
+Contaminated normal & 60.0 & 9.0 & 8.6 & 9.5 (0.1) & 9.5 & 96.1 & 7.6 (0.1) & 7.6 & 95.6 & 9.2 & 96.3\\
+Mean network $+0.05\sigma$ & 16.0 & 7.5 & 8.5 & 8.9 (0.1) & 8.9 & 99.0 & 7.6 (0.1) & 7.6 & 98.9 & 9.0 & 99.1\\
+Scale network $-3\%$ & 22.0 & 7.7 & 8.6 & 8.9 (0.1) & 8.9 & 98.9 & 7.8 (0.1) & 7.8 & 98.8 & 9.0 & 99.1\\
+$t_5$, both network errors & 62.7 & 16.1 & 7.9 & 9.1 (0.1) & 9.1 & 94.7 & 7.1 (0.1) & 7.1 & 93.5 & 8.9 & 94.8\\
+AR(1) estimated & 9.0 & 7.7 & 8.6 & 8.7 (0.1) & 8.8 & 98.9 & 7.7 (0.1) & 7.7 & 98.7 & 9.0 & 99.0\\
+$t_5$, AR(1) estimated & 54.3 & 16.4 & 8.3 & 9.3 (0.1) & 9.3 & 94.4 & 7.4 (0.2) & 7.4 & 93.5 & 8.9 & 94.6\\
+$t_5$, 30\% nonnull calib. & 54.2 & 15.6 & 8.1 & 9.6 (0.1) & 9.6 & 94.4 & 7.3 (0.1) & 7.3 & 93.2 & 9.0 & 94.6\\
+AR(1) ignored & 38.1 & 8.8 & 9.8 & 38.4 (0.2) & 38.4 & 99.5 & 8.8 (0.2) & 8.8 & 97.6 & 9.1 & 99.1\\
+Patient mean error, SD $0.5n_i^{-1/2}$ & 12.0 & 7.7 & 8.4 & 11.8 (0.1) & 11.8 & 98.8 & 7.6 (0.1) & 7.6 & 98.2 & 9.0 & 99.1\\
+Patient mean error, SD $n_i^{-1/2}$ & 24.0 & 7.9 & 8.7 & 23.9 (0.2) & 23.9 & 98.3 & 7.9 (0.1) & 7.9 & 94.2 & 9.1 & 99.1\\
+Gaussian, all null & 9.7 & 8.4 & 9.2 & 9.4 (0.7) & 9.7 & -- & 8.6 (0.6) & 8.8 & -- & 9.7 & --\\
+$t_5$, all null & 100.0 & 97.4 & 9.6 & 10.3 (0.7) & 10.5 & -- & 8.9 (0.6) & 9.2 & -- & 9.7 & --\\
+\end{longtable}\endgroup
+
+\begingroup\setstretch{1.1}\footnotesize\setlength{\tabcolsep}{2.5pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{2.3cm}lrrrrrrrrrr@{}}
+\caption{Main study, signal strength, $q=0.10$: 500 repetitions per row; A and TS$_q$ as in Table~\ref{tab:ms-robustness-5}; the patient-specific mean error has standard deviation $n_i^{-1/2}$. GS FDR is given with its Monte Carlo standard error; BH FDR and GS power (\%) follow. Benchmark is GS on the exact pair. BH power differs from GS power by at most 0.4 percentage points in any cell and is in the result files.}\label{tab:ms-strength-10}\\
+\toprule
+ &  &  &  & \multicolumn{3}{c}{First stage only} & \multicolumn{3}{c}{Two-stage} & \multicolumn{2}{c}{Benchmark}\\
+\cmidrule(lr){5-7}\cmidrule(lr){8-10}\cmidrule(lr){11-12}
+Condition & $r$ & A & TS$_q$ & GS FDR & BH FDR & Power & GS FDR & BH FDR & Power & GS FDR & Power\\
+\midrule\endfirsthead
+\multicolumn{12}{l}{\textit{Continued}}\\
+\toprule
+ &  &  &  & \multicolumn{3}{c}{First stage only} & \multicolumn{3}{c}{Two-stage} & \multicolumn{2}{c}{Benchmark}\\
+\cmidrule(lr){5-7}\cmidrule(lr){8-10}\cmidrule(lr){11-12}
+Condition & $r$ & A & TS$_q$ & GS FDR & BH FDR & Power & GS FDR & BH FDR & Power & GS FDR & Power\\
+\midrule\endhead
+\bottomrule\endfoot
+Gaussian, correct & 0.5 & 9.3 & 5.4 & 9.1 (0.3) & 9.1 & 25.9 & 4.7 (0.3) & 4.9 & 17.1 & 9.3 & 27.4\\
+ & 1 & 9.0 & 7.4 & 9.0 (0.2) & 9.0 & 76.7 & 6.6 (0.2) & 6.6 & 72.5 & 9.0 & 77.8\\
+ & 1.5 & 9.0 & 8.2 & 8.8 (0.1) & 8.8 & 94.7 & 7.5 (0.1) & 7.5 & 93.9 & 9.0 & 95.1\\
+ & 2 & 9.1 & 8.9 & 9.0 (0.1) & 9.0 & 99.0 & 8.0 (0.1) & 8.0 & 98.9 & 9.1 & 99.1\\
+ & 2.5 & 8.8 & 8.8 & 8.6 (0.1) & 8.6 & 99.8 & 7.9 (0.1) & 7.9 & 99.8 & 8.8 & 99.9\\
+ & 3 & 9.0 & 8.9 & 8.7 (0.1) & 8.7 & 100.0 & 7.9 (0.1) & 7.9 & 100.0 & 9.0 & 100.0\\
+$t_5$ & 0.5 & 65.7 & 4.9 & 9.3 (0.3) & 9.5 & 19.6 & 4.3 (0.3) & 4.5 & 10.8 & 8.8 & 19.3\\
+ & 1 & 57.9 & 6.9 & 9.6 (0.2) & 9.6 & 65.0 & 6.2 (0.2) & 6.2 & 58.5 & 9.1 & 65.0\\
+ & 1.5 & 55.0 & 7.5 & 9.4 (0.1) & 9.4 & 86.3 & 6.7 (0.1) & 6.7 & 83.5 & 8.9 & 86.5\\
+ & 2 & 54.2 & 8.3 & 9.3 (0.1) & 9.3 & 94.5 & 7.5 (0.1) & 7.5 & 93.6 & 9.1 & 94.7\\
+ & 2.5 & 54.0 & 8.6 & 9.5 (0.1) & 9.5 & 97.8 & 7.7 (0.1) & 7.7 & 97.3 & 9.2 & 97.8\\
+ & 3 & 54.0 & 8.7 & 9.3 (0.1) & 9.3 & 99.2 & 7.9 (0.1) & 7.9 & 99.0 & 9.0 & 99.2\\
+AR(1) ignored & 0.5 & 43.6 & 7.6 & 43.9 (0.3) & 43.9 & 58.9 & 6.9 (0.4) & 7.0 & 14.4 & 9.3 & 27.1\\
+ & 1 & 38.8 & 8.5 & 39.2 (0.2) & 39.3 & 89.6 & 7.7 (0.2) & 7.7 & 65.5 & 9.0 & 77.9\\
+ & 1.5 & 38.2 & 9.4 & 38.5 (0.2) & 38.5 & 97.6 & 8.4 (0.1) & 8.4 & 90.1 & 9.1 & 95.1\\
+ & 2 & 38.0 & 10.1 & 38.1 (0.2) & 38.1 & 99.5 & 9.1 (0.2) & 9.1 & 97.7 & 9.2 & 99.1\\
+ & 2.5 & 38.1 & 10.2 & 38.2 (0.2) & 38.2 & 99.9 & 9.1 (0.2) & 9.1 & 99.4 & 9.2 & 99.8\\
+ & 3 & 37.7 & 10.4 & 38.0 (0.2) & 38.0 & 100.0 & 9.5 (0.2) & 9.5 & 99.9 & 9.1 & 100.0\\
+Patient mean error & 0.5 & 30.1 & 5.9 & 30.5 (0.3) & 30.6 & 35.0 & 5.4 (0.4) & 5.5 & 9.9 & 9.1 & 27.1\\
+ & 1 & 25.0 & 7.4 & 25.2 (0.2) & 25.2 & 77.4 & 6.6 (0.2) & 6.7 & 56.1 & 8.9 & 77.8\\
+ & 1.5 & 24.1 & 8.3 & 24.2 (0.2) & 24.2 & 93.6 & 7.5 (0.1) & 7.5 & 84.0 & 8.9 & 95.0\\
+ & 2 & 24.0 & 8.9 & 23.8 (0.2) & 23.9 & 98.3 & 8.1 (0.1) & 8.1 & 94.6 & 9.1 & 99.1\\
+ & 2.5 & 23.8 & 8.7 & 23.7 (0.2) & 23.8 & 99.6 & 7.9 (0.1) & 7.9 & 98.2 & 8.9 & 99.9\\
+ & 3 & 23.5 & 9.1 & 23.4 (0.2) & 23.4 & 99.9 & 8.3 (0.1) & 8.3 & 99.4 & 9.1 & 100.0\\
+\end{longtable}\endgroup
+
+\begingroup\setstretch{1.1}\footnotesize\setlength{\tabcolsep}{1.9pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{1.7cm}llrrrrrrrrrr@{}}
+\caption{Main study, cohort sizes, $q=0.10$: signal strength $r=2$, 500 repetitions per row; A and TS$_q$ as in Table~\ref{tab:ms-robustness-5}; the patient-specific mean error has standard deviation $n_i^{-1/2}$. GS FDR is given with its Monte Carlo standard error; BH FDR and GS power (\%) follow. Benchmark is GS on the exact pair. BH power differs from GS power by at most 0.4 percentage points in any cell and is in the result files.}\label{tab:ms-sizes-10}\\
+\toprule
+ &  &  &  &  & \multicolumn{3}{c}{First stage only} & \multicolumn{3}{c}{Two-stage} & \multicolumn{2}{c}{Benchmark}\\
+\cmidrule(lr){6-8}\cmidrule(lr){9-11}\cmidrule(lr){12-13}
+Condition & $m$ & $N$ & A & TS$_q$ & GS FDR & BH FDR & Power & GS FDR & BH FDR & Power & GS FDR & Power\\
+\midrule\endfirsthead
+\multicolumn{13}{l}{\textit{Continued}}\\
+\toprule
+ &  &  &  &  & \multicolumn{3}{c}{First stage only} & \multicolumn{3}{c}{Two-stage} & \multicolumn{2}{c}{Benchmark}\\
+\cmidrule(lr){6-8}\cmidrule(lr){9-11}\cmidrule(lr){12-13}
+Condition & $m$ & $N$ & A & TS$_q$ & GS FDR & BH FDR & Power & GS FDR & BH FDR & Power & GS FDR & Power\\
+\midrule\endhead
+\bottomrule\endfoot
+Gaussian, correct & 500 & 100 & 9.0 & 8.5 & 9.4 (0.2) & 9.4 & 97.8 & 7.6 (0.2) & 7.6 & 97.4 & 9.0 & 98.1\\
+ & 1000 & 200 & 8.9 & 8.8 & 8.8 (0.1) & 8.8 & 98.9 & 7.9 (0.1) & 7.9 & 98.8 & 8.9 & 99.1\\
+ & 2000 & 500 & 8.9 & 8.6 & 8.3 (0.1) & 8.3 & 99.5 & 7.8 (0.1) & 7.8 & 99.4 & 8.9 & 99.5\\
+AR(1) ignored & 500 & 100 & 37.8 & 9.2 & 39.2 (0.3) & 39.2 & 99.0 & 8.2 (0.2) & 8.2 & 95.1 & 8.7 & 98.1\\
+ & 1000 & 200 & 37.9 & 9.8 & 38.1 (0.2) & 38.2 & 99.5 & 9.0 (0.2) & 9.0 & 97.5 & 9.0 & 99.0\\
+ & 2000 & 500 & 37.9 & 10.0 & 37.5 (0.1) & 37.5 & 99.8 & 9.0 (0.1) & 9.0 & 98.7 & 9.0 & 99.6\\
+Patient mean error & 500 & 100 & 24.0 & 8.2 & 25.0 (0.3) & 25.0 & 97.1 & 7.3 (0.2) & 7.3 & 90.8 & 8.9 & 98.1\\
+ & 1000 & 200 & 24.0 & 8.9 & 24.0 (0.2) & 24.1 & 98.4 & 7.9 (0.1) & 7.9 & 94.5 & 9.1 & 99.1\\
+ & 2000 & 500 & 23.9 & 9.1 & 23.3 (0.1) & 23.3 & 99.1 & 8.2 (0.1) & 8.2 & 96.7 & 9.0 & 99.6\\
+\end{longtable}\endgroup
+
+\begingroup\setstretch{1.1}\footnotesize\setlength{\tabcolsep}{2.5pt}
+\begin{longtable}{@{}llrrrrrrrrr@{}}
+\caption{Main study, contamination of the calibration cohort, $q=0.10$: $t_5$ innovations, signal strength $r=2$, 500 repetitions per row. Patterns: M mixed departures with balanced signs; L level shifts, V volatility and J joint departures with 90\% positive signs. The second column is the percentage of nonnull calibration patients; TS$_q$ as in Table~\ref{tab:ms-robustness-5}. GS FDR is given with its Monte Carlo standard error; BH FDR and GS power (\%) follow. Benchmark is GS on the exact pair. BH power differs from GS power by at most 0.4 percentage points in any cell and is in the result files.}\label{tab:ms-contamination-10}\\
+\toprule
+ &  &  & \multicolumn{3}{c}{First stage only} & \multicolumn{3}{c}{Two-stage} & \multicolumn{2}{c}{Benchmark}\\
+\cmidrule(lr){4-6}\cmidrule(lr){7-9}\cmidrule(lr){10-11}
+Pattern & \% & TS$_q$ & GS FDR & BH FDR & Power & GS FDR & BH FDR & Power & GS FDR & Power\\
+\midrule\endfirsthead
+\multicolumn{11}{l}{\textit{Continued}}\\
+\toprule
+ &  &  & \multicolumn{3}{c}{First stage only} & \multicolumn{3}{c}{Two-stage} & \multicolumn{2}{c}{Benchmark}\\
+\cmidrule(lr){4-6}\cmidrule(lr){7-9}\cmidrule(lr){10-11}
+Pattern & \% & TS$_q$ & GS FDR & BH FDR & Power & GS FDR & BH FDR & Power & GS FDR & Power\\
+\midrule\endhead
+\bottomrule\endfoot
+Clean &  & 8.3 & 9.2 (0.1) & 9.2 & 94.5 & 7.5 (0.1) & 7.5 & 93.5 & 9.0 & 94.7\\
+M & 10 & 8.3 & 9.2 (0.1) & 9.2 & 94.5 & 7.5 (0.1) & 7.5 & 93.5 & 9.0 & 94.7\\
+M & 20 & 8.1 & 9.3 (0.1) & 9.3 & 94.4 & 7.3 (0.1) & 7.3 & 93.2 & 9.0 & 94.6\\
+M & 30 & 7.9 & 9.5 (0.1) & 9.5 & 94.4 & 7.1 (0.1) & 7.1 & 93.2 & 9.0 & 94.6\\
+L & 10 & 8.4 & 9.5 (0.1) & 9.6 & 94.4 & 7.5 (0.1) & 7.5 & 93.6 & 8.9 & 94.6\\
+L & 20 & 8.2 & 11.1 (0.2) & 11.1 & 94.5 & 7.3 (0.1) & 7.4 & 93.5 & 9.0 & 94.7\\
+L & 30 & 8.6 & 15.8 (0.3) & 15.8 & 94.7 & 7.8 (0.1) & 7.8 & 93.6 & 9.3 & 94.9\\
+V & 10 & 7.9 & 9.1 (0.1) & 9.1 & 94.2 & 7.1 (0.1) & 7.1 & 93.3 & 8.8 & 94.5\\
+V & 20 & 8.3 & 10.8 (0.2) & 10.8 & 94.1 & 7.4 (0.1) & 7.4 & 93.1 & 9.1 & 94.6\\
+V & 30 & 7.7 & 15.3 (0.3) & 15.4 & 93.2 & 6.9 (0.1) & 6.9 & 92.4 & 9.0 & 94.5\\
+J & 10 & 7.9 & 9.5 (0.1) & 9.5 & 94.5 & 7.1 (0.1) & 7.1 & 93.3 & 9.0 & 94.7\\
+J & 20 & 7.7 & 12.7 (0.2) & 12.8 & 94.2 & 6.9 (0.1) & 6.9 & 92.9 & 9.0 & 94.8\\
+J & 30 & 7.2 & 20.6 (0.3) & 20.6 & 93.3 & 6.4 (0.1) & 6.4 & 91.8 & 9.0 & 94.5\\
+\end{longtable}\endgroup
+
+\begingroup\setstretch{1.1}\footnotesize\setlength{\tabcolsep}{1.9pt}
+\begin{longtable}{@{}llrrrrrrrrrrr@{}}
+\caption{Main study, SiLU training sizes, $q=0.10$: signal strength $r=2$, 200 independent fits per cell. G Gaussian short, GL Gaussian long, T short $t_5$ trajectories; A, PL and TS$_q$ as in Table~\ref{tab:ms-robustness-5}. GS FDR is given with its Monte Carlo standard error; BH FDR and GS power (\%) follow. Benchmark is GS on the exact pair. BH power differs from GS power by at most 0.4 percentage points in any cell and is in the result files.}\label{tab:ms-neural-10}\\
+\toprule
+ &  &  &  &  & \multicolumn{3}{c}{First stage only} & \multicolumn{3}{c}{Two-stage} & \multicolumn{2}{c}{Benchmark}\\
+\cmidrule(lr){6-8}\cmidrule(lr){9-11}\cmidrule(lr){12-13}
+Setting & $M_{\rm tr}$ & A & PL & TS$_q$ & GS FDR & BH FDR & Power & GS FDR & BH FDR & Power & GS FDR & Power\\
+\midrule\endfirsthead
+\multicolumn{13}{l}{\textit{Continued}}\\
+\toprule
+ &  &  &  &  & \multicolumn{3}{c}{First stage only} & \multicolumn{3}{c}{Two-stage} & \multicolumn{2}{c}{Benchmark}\\
+\cmidrule(lr){6-8}\cmidrule(lr){9-11}\cmidrule(lr){12-13}
+Setting & $M_{\rm tr}$ & A & PL & TS$_q$ & GS FDR & BH FDR & Power & GS FDR & BH FDR & Power & GS FDR & Power\\
+\midrule\endhead
+\bottomrule\endfoot
+G & 100 & 24.3 & 7.6 & 8.3 & 19.7 (0.5) & 19.7 & 98.0 & 7.4 (0.2) & 7.4 & 94.9 & 8.8 & 99.1\\
+G & 200 & 17.6 & 7.4 & 8.2 & 15.0 (0.3) & 15.0 & 98.2 & 7.4 (0.2) & 7.4 & 96.3 & 9.0 & 98.9\\
+G & 400 & 15.4 & 7.3 & 8.3 & 12.7 (0.3) & 12.7 & 98.5 & 7.4 (0.2) & 7.4 & 97.5 & 9.0 & 99.0\\
+G & 800 & 11.5 & 7.7 & 8.5 & 9.5 (0.2) & 9.5 & 98.6 & 7.8 (0.2) & 7.8 & 98.2 & 8.8 & 98.9\\
+G & 1600 & 10.1 & 7.3 & 8.1 & 8.6 (0.2) & 8.6 & 98.7 & 7.4 (0.2) & 7.4 & 98.5 & 8.7 & 99.1\\
+GL & 100 & 36.5 & 6.6 & 7.3 & 31.0 (1.0) & 31.0 & 98.2 & 6.6 (0.3) & 6.6 & 90.2 & 8.7 & 99.0\\
+GL & 200 & 25.1 & 7.0 & 7.9 & 20.0 (0.7) & 20.0 & 98.5 & 7.1 (0.2) & 7.1 & 95.1 & 9.4 & 99.1\\
+GL & 400 & 16.9 & 7.4 & 8.2 & 13.5 (0.4) & 13.5 & 98.7 & 7.3 (0.2) & 7.3 & 97.6 & 8.9 & 99.1\\
+GL & 800 & 13.8 & 7.3 & 8.1 & 11.7 (0.3) & 11.7 & 98.9 & 7.3 (0.2) & 7.3 & 98.2 & 9.0 & 99.1\\
+GL & 1600 & 12.0 & 7.2 & 8.0 & 10.5 (0.2) & 10.5 & 98.8 & 7.2 (0.2) & 7.2 & 98.3 & 8.7 & 99.1\\
+T & 100 & 75.8 & 14.6 & 8.2 & 20.6 (0.5) & 20.6 & 93.8 & 7.1 (0.2) & 7.1 & 88.2 & 8.7 & 94.5\\
+T & 200 & 75.2 & 15.1 & 7.6 & 16.6 (0.4) & 16.6 & 93.8 & 6.7 (0.2) & 6.7 & 89.7 & 8.9 & 94.6\\
+T & 400 & 75.0 & 14.8 & 7.9 & 14.0 (0.4) & 14.0 & 94.1 & 7.0 (0.2) & 7.0 & 91.4 & 9.0 & 94.4\\
+T & 800 & 74.4 & 15.3 & 8.6 & 11.7 (0.3) & 11.7 & 93.8 & 7.6 (0.3) & 7.7 & 92.1 & 9.3 & 94.3\\
+T & 1600 & 74.0 & 15.1 & 7.9 & 9.7 (0.2) & 9.7 & 94.1 & 7.0 (0.2) & 7.0 & 92.8 & 8.9 & 94.5\\
+\end{longtable}\endgroup
+
+\begingroup\setstretch{1.1}\footnotesize\setlength{\tabcolsep}{2.5pt}
+\begin{longtable}{@{}lllrrrrrrrrrr@{}}
+\caption{Main study, typical patients that differ (experiment H), $q=0.10$. Offsets: standard deviations of the level and log standard-deviation offsets of every patient, independent except in the rows marked $\dagger$, where their correlation is $-0.4$; $k$: distance of the 5\% nonnull patients from the centre of that law, in its standard deviations (none: no nonnull patient, where the FDR is the probability of any selection). NS is the GS FDR of the first stage and TS$_q$ that of the two-stage pair at the level $q$, without the margin. GS FDR is given with its Monte Carlo standard error; the column BH is the FDR under BH selection; Level and Vol.\ are the percentages of nonnull patients with a level and with a volatility offset that GS selects. Series have 100 to 400 epochs and AR(1) coefficient 0.3, except in the rows marked with an asterisk, which have one series length, 144 epochs, and coefficient 0.83. Rows have 200 repetitions, and those without nonnull patients 1000.}\label{tab:ms-typical-10}\\
+\toprule
+ &  &  &  & \multicolumn{4}{c}{Score-scale reference} &  & \multicolumn{4}{c}{Two-stage}\\
+\cmidrule(lr){5-8}\cmidrule(lr){10-13}
+Innovations & Offsets & $k$ & NS & GS FDR & BH & Level & Vol. & TS$_q$ & GS FDR & BH & Level & Vol.\\
+\midrule\endfirsthead
+\multicolumn{13}{l}{\textit{Continued}}\\
+\toprule
+ &  &  &  & \multicolumn{4}{c}{Score-scale reference} &  & \multicolumn{4}{c}{Two-stage}\\
+\cmidrule(lr){5-8}\cmidrule(lr){10-13}
+Innovations & Offsets & $k$ & NS & GS FDR & BH & Level & Vol. & TS$_q$ & GS FDR & BH & Level & Vol.\\
+\midrule\endhead
+\bottomrule\endfoot
+Gaussian & (0.30, 0.10) & 5 & 92.9 & 32.4 (0.5) & 32.5 & 95.9 & 87.6 & 9.3 & 8.4 (0.3) & 8.4 & 99.9 & 97.9\\
+Gaussian & (0.75, 0.25) & 5 & 94.7 & 40.1 (0.5) & 40.1 & 99.4 & 87.3 & 9.2 & 8.3 (0.3) & 8.3 & 100.0 & 100.0\\
+Gaussian & (1.25, 0.40) & 5 & 94.9 & 42.1 (0.5) & 42.1 & 93.0 & 79.0 & 9.9 & 8.8 (0.3) & 8.8 & 100.0 & 100.0\\
+Gaussian & (0, 0.40) & 5 & 93.8 & 61.0 (0.3) & 61.0 & -- & 79.1 & 9.5 & 8.6 (0.3) & 8.6 & -- & 100.0\\
+Gaussian & (1.25, 0.40)$^\dagger$ & 5 & 94.9 & 43.4 (0.5) & 43.4 & 94.0 & 79.6 & 8.2 & 7.5 (0.3) & 7.5 & 100.0 & 100.0\\
+$t_5$ & (0.30, 0.10) & 5 & 92.7 & 29.1 (0.5) & 29.1 & 94.2 & 81.3 & 9.9 & 8.9 (0.3) & 8.9 & 100.0 & 93.1\\
+$t_5$ & (0.75, 0.25) & 5 & 94.6 & 32.4 (0.5) & 32.4 & 90.8 & 89.8 & 9.2 & 8.3 (0.3) & 8.3 & 100.0 & 100.0\\
+$t_5$ & (1.25, 0.40) & 5 & 94.9 & 32.1 (0.5) & 32.1 & 74.0 & 81.6 & 10.0 & 9.0 (0.3) & 9.0 & 100.0 & 100.0\\
+$t_5$ & (0, 0.40) & 5 & 93.4 & 44.0 (0.5) & 44.1 & -- & 88.0 & 9.3 & 8.4 (0.3) & 8.4 & -- & 100.0\\
+$t_5$ & (1.25, 0.40)$^\dagger$ & 5 & 94.8 & 35.7 (0.5) & 35.7 & 74.3 & 84.7 & 8.7 & 7.7 (0.3) & 7.8 & 100.0 & 100.0\\
+Gaussian & (0.75, 0.25) & 3 & 94.7 & 48.9 (0.5) & 48.9 & 44.9 & 46.8 & 9.5 & 9.1 (1.9) & 9.5 & 0.2 & 0.4\\
+Gaussian & (0.75, 0.25) & 3.5 & 94.7 & 44.6 (0.5) & 44.7 & 65.6 & 64.3 & 8.2 & 6.6 (0.5) & 8.2 & 60.7 & 56.8\\
+Gaussian & (0.75, 0.25) & 4 & 94.7 & 43.3 (0.5) & 43.4 & 81.6 & 74.2 & 10.0 & 9.3 (0.3) & 9.3 & 100.0 & 99.6\\
+Gaussian & (0.75, 0.25) & 4.5 & 94.7 & 41.2 (0.5) & 41.3 & 92.3 & 82.1 & 9.5 & 8.4 (0.3) & 8.5 & 100.0 & 100.0\\
+Gaussian & (0.75, 0.25) & 6 & 94.7 & 39.8 (0.5) & 39.8 & 100.0 & 91.3 & 9.1 & 8.3 (0.3) & 8.3 & 100.0 & 100.0\\
+$t_5$ & (0.75, 0.25) & 3 & 94.6 & 41.4 (0.7) & 41.5 & 36.8 & 35.1 & 10.2 & 9.8 (2.0) & 10.4 & 0.2 & 0.3\\
+$t_5$ & (0.75, 0.25) & 3.5 & 94.6 & 37.0 (0.6) & 37.1 & 54.4 & 54.9 & 8.2 & 8.0 (0.8) & 7.8 & 58.7 & 49.7\\
+$t_5$ & (0.75, 0.25) & 4 & 94.6 & 35.4 (0.5) & 35.4 & 70.9 & 70.2 & 9.5 & 8.6 (0.3) & 8.6 & 100.0 & 98.0\\
+$t_5$ & (0.75, 0.25) & 4.5 & 94.6 & 33.6 (0.5) & 33.6 & 82.3 & 82.0 & 9.1 & 8.3 (0.3) & 8.3 & 100.0 & 99.9\\
+$t_5$ & (0.75, 0.25) & 6 & 94.6 & 32.3 (0.5) & 32.4 & 98.2 & 96.4 & 9.9 & 9.0 (0.3) & 9.0 & 100.0 & 100.0\\
+Gaussian & (0.75, 0.25) & none & 100.0 & 98.7 (0.4) & 99.1 & -- & -- & 9.7 & 8.7 (0.9) & 8.9 & -- & --\\
+$t_5$ & (0.75, 0.25) & none & 100.0 & 93.4 (0.8) & 95.3 & -- & -- & 9.9 & 9.0 (0.9) & 9.0 & -- & --\\
+$t_5$* & (2.9, 0.42) & 4 & 94.8 & 2.6 (0.3) & 2.6 & 0.1 & 47.3 & 10.1 & 9.0 (0.3) & 9.0 & 100.0 & 99.9\\
+$t_5$* & (2.9, 0.42) & 6 & 94.8 & 2.6 (0.2) & 2.6 & 84.5 & 97.7 & 9.2 & 8.2 (0.3) & 8.2 & 100.0 & 100.0\\
+$t_5$* & (2.9, 0.42) & none & 100.0 & 5.0 (0.7) & 5.1 & -- & -- & 10.5 & 9.5 (0.9) & 9.5 & -- & --\\
+\end{longtable}\endgroup
+
+\begingroup\setstretch{1.1}\footnotesize\setlength{\tabcolsep}{2.5pt}
+\begin{longtable}{@{}rrrrrrrr@{}}
+\caption{Main study, the second stage after SiLU learning: percentage of fits in which the law of offsets was given a spread in the level and in the log standard deviation, mean (MCSE) of the fitted spreads, in units of the sampling error of a series of median length (level) and of the median patient (log standard deviation), and mean (MCSE) of the scales of the final standardisation.}\label{tab:ms-reference}\\
+\toprule
+Setting & $M_{\rm tr}$ & Level, \% & Log SD, \% & Level spread & Log-SD spread & $\widetilde s_a$ & $\widetilde s_c$\\
+\midrule\endfirsthead
+\multicolumn{8}{l}{\textit{Continued}}\\
+\toprule
+Setting & $M_{\rm tr}$ & Level, \% & Log SD, \% & Level spread & Log-SD spread & $\widetilde s_a$ & $\widetilde s_c$\\
+\midrule\endhead
+\bottomrule\endfoot
+G & 100 & 90 & 26 & 0.51 (0.01) & 0.15 (0.02) & 1.02 (0.00) & 1.02 (0.00)\\
+G & 200 & 80 & 7 & 0.41 (0.02) & 0.03 (0.01) & 1.02 (0.00) & 1.01 (0.00)\\
+G & 400 & 47 & 6 & 0.23 (0.02) & 0.03 (0.01) & 1.03 (0.00) & 1.01 (0.00)\\
+G & 800 & 14 & 3 & 0.06 (0.01) & 0.01 (0.01) & 1.01 (0.00) & 1.00 (0.00)\\
+G & 1600 & 6 & 2 & 0.03 (0.01) & 0.01 (0.00) & 1.01 (0.00) & 1.00 (0.00)\\
+GL & 100 & 86 & 46 & 0.77 (0.03) & 0.24 (0.02) & 1.01 (0.00) & 1.01 (0.00)\\
+GL & 200 & 62 & 33 & 0.41 (0.03) & 0.17 (0.02) & 1.01 (0.00) & 1.02 (0.00)\\
+GL & 400 & 33 & 26 & 0.16 (0.02) & 0.12 (0.01) & 1.02 (0.00) & 1.01 (0.00)\\
+GL & 800 & 28 & 16 & 0.12 (0.01) & 0.07 (0.01) & 1.02 (0.00) & 1.01 (0.00)\\
+GL & 1600 & 18 & 11 & 0.07 (0.01) & 0.04 (0.01) & 1.02 (0.00) & 1.01 (0.00)\\
+T & 100 & 92 & 27 & 0.52 (0.01) & 0.13 (0.02) & 1.02 (0.00) & 1.03 (0.00)\\
+T & 200 & 79 & 12 & 0.43 (0.02) & 0.05 (0.01) & 1.02 (0.00) & 1.03 (0.00)\\
+T & 400 & 52 & 6 & 0.27 (0.02) & 0.02 (0.01) & 1.02 (0.00) & 1.02 (0.00)\\
+T & 800 & 20 & 6 & 0.09 (0.01) & 0.03 (0.01) & 1.02 (0.00) & 1.01 (0.00)\\
+T & 1600 & 4 & 3 & 0.02 (0.01) & 0.01 (0.00) & 1.01 (0.00) & 1.02 (0.00)\\
+\end{longtable}\endgroup
