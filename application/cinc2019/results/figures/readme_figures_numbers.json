@@ -1,0 +1,42 @@
+{
+ "signatures": {
+  "level_axis": 40.0,
+  "sd_ratio_axis": [
+   0.0123,
+   7.61
+  ],
+  "shrink_factor_quartiles": {
+   "first_stage": [
+    0.18,
+    0.31,
+    0.44
+   ],
+   "two_stage": [
+    0.03,
+    0.09,
+    0.21
+   ]
+  },
+  "sd_ratio_of_estimates": {
+   "first_stage": [
+    0.015,
+    6.09
+   ],
+   "two_stage": [
+    0.015,
+    4.17
+   ]
+  },
+  "level_of_estimates": {
+   "first_stage": [
+    -37.9,
+    22.0
+   ],
+   "two_stage": [
+    -37.9,
+    22.0
+   ]
+  }
+ },
+ "largest_difference_from_stored_signatures": 5.329070518200751e-15
+}

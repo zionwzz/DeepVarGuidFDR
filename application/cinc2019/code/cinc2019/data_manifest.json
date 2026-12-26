@@ -1,0 +1,24 @@
+{
+  "note": "Files of the PhysioNet/Computing in Cardiology Challenge 2019 training sets that were analysed. sha256_of_manifest is the SHA-256 of the lines '<file name> <sha256 of the file>\\n' over the files in sorted order.",
+  "training_setA": {
+    "files": 20336,
+    "data_rows": 790215,
+    "first": "p000001.psv",
+    "last": "p020643.psv",
+    "sha256_of_manifest": "de957c4d98873df83fc27d380c0368e89e4ae8a99f949c19ade0eac358e34940"
+  },
+  "training_setB": {
+    "files": 20000,
+    "data_rows": 761995,
+    "first": "p100001.psv",
+    "last": "p120000.psv",
+    "sha256_of_manifest": "1f8f9471f3e3c88946aa26a50dcb89b6f29686984f8fed3534c867b3b9b0fa86"
+  },
+  "roles_setB": {
+    "file": "design_roles_setB.csv",
+    "seed": 20261124,
+    "exploration": 5000,
+    "reserve": 5000,
+    "locked": 10000
+  }
+}

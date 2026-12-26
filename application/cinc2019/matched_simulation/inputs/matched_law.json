@@ -1,0 +1,39 @@
+{
+ "gauss": {
+  "tau_a": 0.900970458984375,
+  "tau_c": 0.3481292724609375,
+  "r": 0.36257019042968747,
+  "check_other_seed": [
+   1.0281829966954021,
+   0.3921321555044565,
+   0.28545759603028603
+  ]
+ },
+ "pool": {
+  "tau_a": 0.786529541015625,
+  "tau_c": 0.2586822509765625,
+  "r": 0.40988464355468746,
+  "check_other_seed": [
+   1.023531095894548,
+   0.39251944569821,
+   0.2845459348266537
+  ]
+ },
+ "target": [
+  1.0164971200743802,
+  0.39284411631038674,
+  0.28180187658957334
+ ],
+ "pool_proc": {
+  "tau_a": 0.707,
+  "tau_c": 0.355,
+  "r": 0.3,
+  "note": "residual pool; chosen so that the second stage's fitted law on simulated null cohorts matches its fitted law on CinC (median tau_a 2.95, tau_c 1.44, r 0.25)"
+ },
+ "gauss_proc": {
+  "tau_a": 0.854,
+  "tau_c": 0.279,
+  "r": 0.26,
+  "note": "Gaussian innovations; same matching as pool_proc"
+ }
+}

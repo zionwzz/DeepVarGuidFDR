@@ -1,0 +1,24 @@
+{
+  "_comment": "CinC 2019, respiratory rate; series of different lengths (first run of at least 12 consecutive complete hours, kept whole); rotation design with 5 folds per block (screened fold r, calibration fold r+1, the rest train).",
+  "patient_id": "patient_id",
+  "epoch": "hour",
+  "response": "Resp",
+  "covariates": [
+    "HR",
+    "MAP",
+    "O2Sat",
+    "Age",
+    "Gender",
+    "ICULOS",
+    "HospAdmTime"
+  ],
+  "subgroup": null,
+  "n_epochs": null,
+  "n_splits": 5,
+  "seed": 20261120,
+  "q": 0.05,
+  "tolerance_level": 2.0,
+  "tolerance_sd_ratio": 1.25,
+  "response_label": "Respiratory rate (/min)",
+  "working_share": 0.9
+}

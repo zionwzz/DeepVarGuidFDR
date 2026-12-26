@@ -1,0 +1,60 @@
+{
+  "q": 0.05,
+  "working_level": 0.045,
+  "rotations": 105,
+  "screened": 22086,
+  "first_critical_value": {
+    "pair": [
+      4.11,
+      4.12
+    ],
+    "level": [
+      3.7,
+      3.71
+    ]
+  },
+  "selected": {
+    "pair": 309,
+    "level": 185,
+    "both": 145,
+    "pair_not_level": 164,
+    "level_not_pair": 40,
+    "neither": 21737
+  },
+  "rotations_with_a_selection": {
+    "pair": 84,
+    "level": 70
+  },
+  "label": {
+    "pair_not_level": {
+      "patients": 164,
+      "with_label": 37,
+      "percent": 22.6,
+      "interval": [
+        16.4,
+        29.7
+      ]
+    },
+    "neither": {
+      "patients": 21737,
+      "with_label": 1493,
+      "percent": 6.9,
+      "interval": [
+        6.5,
+        7.2
+      ]
+    }
+  },
+  "odds_ratio_pair_not_level_against_neither": {
+    "selected": 164,
+    "selected_with_event": 37,
+    "others": 21737,
+    "others_with_event": 1493,
+    "expected_under_null": 11.83,
+    "p_one_sided": 3.13e-10,
+    "blocks": 21,
+    "odds_ratio": 3.858,
+    "or_lower": 2.583,
+    "or_upper": 5.642
+  }
+}

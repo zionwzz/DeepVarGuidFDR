@@ -1,0 +1,10 @@
+{
+ "patients": 22086,
+ "median_sd_z": 0.6902983669826368,
+ "robust_sd_mean": 1.0164971200743802,
+ "robust_sd_logsd": 0.39284411631038674,
+ "spearman_mean_logsd": 0.28180187658957334,
+ "iqr_mean": 1.3756272097755953,
+ "iqr_logsd": 0.5298976500810326,
+ "zero_sd_patients_dropped": 0
+}

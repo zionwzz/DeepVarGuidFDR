@@ -1,0 +1,62 @@
+{
+  "min_hours": 12,
+  "folds": 5,
+  "split_seed": 20261120,
+  "block_seed": 20261124,
+  "target": 1010,
+  "hospitals": {
+    "B": {
+      "patients_read": 10000,
+      "patients_eligible": 6474,
+      "blocks": 6,
+      "block_sizes": [
+        1079,
+        1079,
+        1079,
+        1079,
+        1079,
+        1079
+      ],
+      "series_hours": {
+        "min": 12,
+        "q25": 14.0,
+        "median": 18.0,
+        "q75": 24.0,
+        "max": 126,
+        "at_least_24": 1712,
+        "at_least_48": 109
+      }
+    },
+    "A": {
+      "patients_read": 20336,
+      "patients_eligible": 15612,
+      "blocks": 15,
+      "block_sizes": [
+        1041,
+        1041,
+        1041,
+        1041,
+        1041,
+        1041,
+        1041,
+        1041,
+        1041,
+        1041,
+        1041,
+        1041,
+        1040,
+        1040,
+        1040
+      ],
+      "series_hours": {
+        "min": 12,
+        "q25": 16.0,
+        "median": 22.0,
+        "q75": 32.0,
+        "max": 228,
+        "at_least_24": 6595,
+        "at_least_48": 777
+      }
+    }
+  }
+}

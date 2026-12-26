@@ -1,0 +1,40 @@
+scope,analysis,group,patients,with_sepsis,proportion,lower,upper
+all,all,all,22086,1581,0.07158,0.06822,0.07506
+all,first_stage,selected,12460,1096,0.08796,0.08304,0.09307
+all,first_stage,level above,4997,531,0.10626,0.09785,0.11514
+all,first_stage,volatility low,1337,183,0.13687,0.11889,0.15647
+all,first_stage,volatility high,1397,72,0.05154,0.04054,0.06447
+all,first_stage,level below,4729,310,0.06555,0.05866,0.07298
+all,first_stage,not selected,9626,485,0.05038,0.0461,0.05494
+all,two_stage,selected,309,79,0.25566,0.20796,0.30812
+all,two_stage,level above,142,41,0.28873,0.21583,0.37068
+all,two_stage,volatility low,127,29,0.22835,0.15857,0.3112
+all,two_stage,volatility high,21,4,0.19048,0.05446,0.41907
+all,two_stage,level below,19,5,0.26316,0.09147,0.51203
+all,two_stage,not selected,21777,1502,0.06897,0.06564,0.07242
+A,all,all,15612,1266,0.08109,0.07686,0.08548
+A,first_stage,selected,9187,880,0.09579,0.08984,0.10199
+A,first_stage,level above,3795,444,0.117,0.10694,0.12765
+A,first_stage,volatility low,907,142,0.15656,0.13351,0.18187
+A,first_stage,volatility high,942,58,0.06157,0.04708,0.07887
+A,first_stage,level below,3543,236,0.06661,0.05862,0.07533
+A,first_stage,not selected,6425,386,0.06008,0.05439,0.06617
+A,two_stage,selected,209,55,0.26316,0.20482,0.32835
+A,two_stage,level above,94,30,0.31915,0.22674,0.42331
+A,two_stage,volatility low,91,20,0.21978,0.13972,0.31882
+A,two_stage,volatility high,19,4,0.21053,0.06052,0.45565
+A,two_stage,level below,5,1,0.2,0.00505,0.71642
+A,two_stage,not selected,15403,1211,0.07862,0.07442,0.08298
+B,all,all,6474,315,0.04866,0.04354,0.05418
+B,first_stage,selected,3273,216,0.06599,0.05773,0.07505
+B,first_stage,level above,1202,87,0.07238,0.05838,0.08852
+B,first_stage,volatility low,430,41,0.09535,0.06929,0.12713
+B,first_stage,volatility high,455,14,0.03077,0.01692,0.05109
+B,first_stage,level below,1186,74,0.06239,0.04931,0.0777
+B,first_stage,not selected,3201,99,0.03093,0.02521,0.03753
+B,two_stage,selected,100,24,0.24,0.16022,0.33574
+B,two_stage,level above,48,11,0.22917,0.12033,0.37312
+B,two_stage,volatility low,36,9,0.25,0.1212,0.42203
+B,two_stage,volatility high,2,0,0.0,0.0,0.84189
+B,two_stage,level below,14,4,0.28571,0.08389,0.58104
+B,two_stage,not selected,6374,291,0.04565,0.04066,0.05107

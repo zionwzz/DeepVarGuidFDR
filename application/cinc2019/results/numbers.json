@@ -1,0 +1,2015 @@
+{
+ "cohort": {
+  "analysis_patients": {
+   "A": 20336,
+   "B": 10000
+  },
+  "eligible": {
+   "A": 15612,
+   "B": 6474
+  },
+  "eligible_all": 22086,
+  "blocks": {
+   "A": 15,
+   "B": 6
+  },
+  "block_sizes": [
+   1040.0,
+   1079.0
+  ],
+  "rotations": 105,
+  "minimum_hours": 12,
+  "training_per_rotation": [
+   624.0,
+   648.0
+  ],
+  "calibration_per_rotation": [
+   208.0,
+   216.0
+  ],
+  "screened_per_rotation": [
+   208.0,
+   216.0
+  ],
+  "series_hours": {
+   "min": 12,
+   "q25": 15.0,
+   "median": 20.0,
+   "q75": 29.0,
+   "max": 228,
+   "below_24": 13779,
+   "at_least_48": 886
+  },
+  "window_sd_quartiles": [
+   2.35,
+   3.14,
+   4.09
+  ],
+  "flat_series": 1362,
+  "fio2_charted_percent": 56.6,
+  "sepsis": {
+   "all": {
+    "with_label": 1581,
+    "patients": 22086,
+    "percent": 7.2,
+    "interval": [
+     6.8,
+     7.5
+    ]
+   },
+   "A": {
+    "with_label": 1266,
+    "patients": 15612,
+    "percent": 8.1,
+    "interval": [
+     7.7,
+     8.5
+    ]
+   },
+   "B": {
+    "with_label": 315,
+    "patients": 6474,
+    "percent": 4.9,
+    "interval": [
+     4.4,
+     5.4
+    ]
+   }
+  }
+ },
+ "diagnostics": {
+  "working_correlation": [
+   0.25,
+   0.43
+  ],
+  "working_correlation_second_stage": [
+   0.27,
+   0.46
+  ],
+  "heldout_r2": [
+   -0.13,
+   0.12
+  ],
+  "heldout_r2_median": 0.06,
+  "normal_score_sd_calibration": [
+   1.11,
+   1.32
+  ],
+  "normal_score_sd_screened": [
+   1.12,
+   1.29
+  ],
+  "acf_before_lags_1_3": [
+   0.23,
+   0.11,
+   0.05
+  ],
+  "acf_after_lags_1_3": [
+   -0.04,
+   0.05,
+   0.03
+  ],
+  "law_level_spread": [
+   1.9,
+   3.4
+  ],
+  "law_level_spread_median": 2.7,
+  "law_log_sd_spread": [
+   0.17,
+   0.37
+  ],
+  "law_log_sd_spread_median": 0.3,
+  "law_log_sd_upper": [
+   0.21,
+   0.41
+  ],
+  "law_correlation_used_in": 92,
+  "law_correlation_range": [
+   0.13,
+   0.45
+  ],
+  "law_level_spread_found_in": 105,
+  "law_log_sd_spread_found_in": 105,
+  "shrinkage_location": [
+   0.74,
+   0.96
+  ],
+  "shrinkage_scale": [
+   0.36,
+   0.77
+  ],
+  "final_scale_level": [
+   0.86,
+   1.18
+  ],
+  "final_scale_volatility": [
+   0.96,
+   1.12
+  ],
+  "final_location_level": [
+   -0.04,
+   0.17
+  ],
+  "final_location_volatility": [
+   -0.08,
+   0.04
+  ],
+  "ten_updates_level": 37,
+  "ten_updates_volatility": 24,
+  "reference_patients": [
+   416.0,
+   432.0
+  ],
+  "limits_implausible": {
+   "fitted_mean_central_99": [
+    15.164569037943556,
+    23.763072374888853
+   ],
+   "fitted_sd_99_5": 7.24786348196305
+  },
+  "implausible_all": 293
+ },
+ "fs": {
+  "selected": 12460,
+  "percent": 56.42,
+  "by_hospital": {
+   "A": 9187,
+   "B": 3273
+  },
+  "percent_by_hospital": {
+   "A": 58.85,
+   "B": 50.56
+  },
+  "percent_by_rotation": [
+   43.5,
+   67.3
+  ],
+  "rotations_with_a_selection": 105,
+  "max_in_a_rotation": 140,
+  "kinds": {
+   "level above": 4997,
+   "volatility low": 1337,
+   "volatility high": 1397,
+   "level below": 4729
+  },
+  "flat": 1092,
+  "implausible_baseline": 205,
+  "implausible_by_kind": {
+   "level above": 85,
+   "volatility low": 44,
+   "volatility high": 11,
+   "level below": 65
+  },
+  "fio2_charted": 7597,
+  "fio2_charted_percent": 61.0,
+  "series_hours_median": 22.0,
+  "by_length": {
+   "12 to 17": {
+    "patients": 8298,
+    "selected": 3954,
+    "percent": 47.65
+   },
+   "18 to 23": {
+    "patients": 5481,
+    "selected": 2997,
+    "percent": 54.68
+   },
+   "24 to 47": {
+    "patients": 7421,
+    "selected": 4831,
+    "percent": 65.1
+   },
+   "48 or more": {
+    "patients": 886,
+    "selected": 678,
+    "percent": 76.52
+   }
+  },
+  "sepsis": {
+   "selected": 12460,
+   "selected_with_event": 1096,
+   "others": 9626,
+   "others_with_event": 485,
+   "expected_under_null": 904.6,
+   "p_one_sided": 4.657e-25,
+   "blocks": 21,
+   "odds_ratio": 1.762,
+   "or_lower": 1.576,
+   "or_upper": 1.973
+  },
+  "sepsis_A": {
+   "selected": 9187,
+   "selected_with_event": 880,
+   "others": 6425,
+   "others_with_event": 386,
+   "expected_under_null": 745.3,
+   "p_one_sided": 2.21e-16,
+   "blocks": 15,
+   "odds_ratio": 1.656,
+   "or_lower": 1.461,
+   "or_upper": 1.88
+  },
+  "sepsis_B": {
+   "selected": 3273,
+   "selected_with_event": 216,
+   "others": 3201,
+   "others_with_event": 99,
+   "expected_under_null": 159.3,
+   "p_one_sided": 2.529e-11,
+   "blocks": 6,
+   "odds_ratio": 2.212,
+   "or_lower": 1.726,
+   "or_upper": 2.851
+  },
+  "sepsis_after_series": {
+   "selected": 11993,
+   "selected_with_event": 629,
+   "others": 9426,
+   "others_with_event": 285,
+   "expected_under_null": 517.1,
+   "p_one_sided": 4.819e-15,
+   "blocks": 21,
+   "odds_ratio": 1.738,
+   "or_lower": 1.504,
+   "or_upper": 2.012
+  },
+  "sepsis_plausible_baseline": {
+   "selected": 12255,
+   "selected_with_event": 1057,
+   "others": 9626,
+   "others_with_event": 485,
+   "expected_under_null": 875.9,
+   "p_one_sided": 5.173e-23,
+   "blocks": 21,
+   "odds_ratio": 1.725,
+   "or_lower": 1.541,
+   "or_upper": 1.932
+  },
+  "sepsis_by_block_and_stay_quartile": {
+   "selected": 12460,
+   "selected_with_event": 1096,
+   "others": 9626,
+   "others_with_event": 485,
+   "expected_under_null": 926.9,
+   "p_one_sided": 2.178e-21,
+   "blocks": 84,
+   "odds_ratio": 1.713,
+   "or_lower": 1.526,
+   "or_upper": 1.924
+  },
+  "sepsis_by_kind": {
+   "level above": {
+    "with_label": 531,
+    "patients": 4997,
+    "percent": 10.6,
+    "interval": [
+     9.8,
+     11.5
+    ]
+   },
+   "volatility low": {
+    "with_label": 183,
+    "patients": 1337,
+    "percent": 13.7,
+    "interval": [
+     11.9,
+     15.6
+    ]
+   },
+   "volatility high": {
+    "with_label": 72,
+    "patients": 1397,
+    "percent": 5.2,
+    "interval": [
+     4.1,
+     6.4
+    ]
+   },
+   "level below": {
+    "with_label": 310,
+    "patients": 4729,
+    "percent": 6.6,
+    "interval": [
+     5.9,
+     7.3
+    ]
+   },
+   "not selected": {
+    "with_label": 485,
+    "patients": 9626,
+    "percent": 5.0,
+    "interval": [
+     4.6,
+     5.5
+    ]
+   }
+  }
+ },
+ "ts": {
+  "selected": 309,
+  "percent": 1.4,
+  "by_hospital": {
+   "A": 209,
+   "B": 100
+  },
+  "percent_by_hospital": {
+   "A": 1.34,
+   "B": 1.54
+  },
+  "percent_by_rotation": [
+   0.0,
+   5.6
+  ],
+  "rotations_with_a_selection": 84,
+  "max_in_a_rotation": 12,
+  "kinds": {
+   "level above": 142,
+   "volatility low": 127,
+   "volatility high": 21,
+   "level below": 19
+  },
+  "flat": 134,
+  "implausible_baseline": 28,
+  "implausible_by_kind": {
+   "level above": 8,
+   "volatility low": 14,
+   "volatility high": 0,
+   "level below": 6
+  },
+  "fio2_charted": 253,
+  "fio2_charted_percent": 81.9,
+  "series_hours_median": 19.0,
+  "by_length": {
+   "12 to 17": {
+    "patients": 8298,
+    "selected": 135,
+    "percent": 1.63
+   },
+   "18 to 23": {
+    "patients": 5481,
+    "selected": 60,
+    "percent": 1.09
+   },
+   "24 to 47": {
+    "patients": 7421,
+    "selected": 99,
+    "percent": 1.33
+   },
+   "48 or more": {
+    "patients": 886,
+    "selected": 15,
+    "percent": 1.69
+   }
+  },
+  "sepsis": {
+   "selected": 309,
+   "selected_with_event": 79,
+   "others": 21777,
+   "others_with_event": 1502,
+   "expected_under_null": 21.99,
+   "p_one_sided": 2.386e-24,
+   "blocks": 21,
+   "odds_ratio": 4.744,
+   "or_lower": 3.598,
+   "or_upper": 6.202
+  },
+  "sepsis_A": {
+   "selected": 209,
+   "selected_with_event": 55,
+   "others": 15403,
+   "others_with_event": 1211,
+   "expected_under_null": 17.02,
+   "p_one_sided": 2.147e-15,
+   "blocks": 15,
+   "odds_ratio": 4.186,
+   "or_lower": 2.999,
+   "or_upper": 5.77
+  },
+  "sepsis_B": {
+   "selected": 100,
+   "selected_with_event": 24,
+   "others": 6374,
+   "others_with_event": 291,
+   "expected_under_null": 4.968,
+   "p_one_sided": 5.03e-11,
+   "blocks": 6,
+   "odds_ratio": 6.515,
+   "or_lower": 3.868,
+   "or_upper": 10.63
+  },
+  "sepsis_after_series": {
+   "selected": 277,
+   "selected_with_event": 47,
+   "others": 21142,
+   "others_with_event": 867,
+   "expected_under_null": 12.06,
+   "p_one_sided": 7.972e-16,
+   "blocks": 21,
+   "odds_ratio": 4.72,
+   "or_lower": 3.342,
+   "or_upper": 6.549
+  },
+  "sepsis_plausible_baseline": {
+   "selected": 281,
+   "selected_with_event": 69,
+   "others": 21777,
+   "others_with_event": 1502,
+   "expected_under_null": 19.78,
+   "p_one_sided": 1.288e-20,
+   "blocks": 21,
+   "odds_ratio": 4.519,
+   "or_lower": 3.367,
+   "or_upper": 6.005
+  },
+  "sepsis_by_block_and_stay_quartile": {
+   "selected": 309,
+   "selected_with_event": 79,
+   "others": 21777,
+   "others_with_event": 1502,
+   "expected_under_null": 30.4,
+   "p_one_sided": 2.045e-17,
+   "blocks": 84,
+   "odds_ratio": 3.801,
+   "or_lower": 2.821,
+   "or_upper": 5.087
+  },
+  "sepsis_by_kind": {
+   "level above": {
+    "with_label": 41,
+    "patients": 142,
+    "percent": 28.9,
+    "interval": [
+     21.6,
+     37.1
+    ]
+   },
+   "volatility low": {
+    "with_label": 29,
+    "patients": 127,
+    "percent": 22.8,
+    "interval": [
+     15.9,
+     31.1
+    ]
+   },
+   "volatility high": {
+    "with_label": 4,
+    "patients": 21,
+    "percent": 19.0,
+    "interval": [
+     5.4,
+     41.9
+    ]
+   },
+   "level below": {
+    "with_label": 5,
+    "patients": 19,
+    "percent": 26.3,
+    "interval": [
+     9.1,
+     51.2
+    ]
+   },
+   "not selected": {
+    "with_label": 1502,
+    "patients": 21777,
+    "percent": 6.9,
+    "interval": [
+     6.6,
+     7.2
+    ]
+   }
+  },
+  "description": {
+   "also_first_stage": 309,
+   "also_score_scale": 103,
+   "smallest_selected_radius": 3.54,
+   "largest_unselected_radius": 4.09,
+   "volatility_low_flat": 114,
+   "volatility_low_sd_median": 0.48,
+   "volatility_low_mean_rate": [
+    10.0,
+    32.0
+   ],
+   "volatility_low_mean_rate_median": 16.0,
+   "level_above_mean_rate": [
+    19.0,
+    41.0
+   ],
+   "level_above_mean_rate_quartiles": [
+    28.0,
+    31.0,
+    33.0
+   ],
+   "level_above_offset": [
+    5.0,
+    22.0
+   ],
+   "level_above_offset_quartiles": [
+    11.0,
+    13.0,
+    15.0
+   ],
+   "level_below_mean_rate": [
+    2.0,
+    22.0
+   ],
+   "level_below_offset": [
+    -20.0,
+    -7.0
+   ],
+   "volatility_high_sd_ratio": [
+    1.5,
+    4.2
+   ],
+   "volatility_high_sd_ratio_median": 2.3,
+   "window_sd_quartiles_selected": [
+    0.55,
+    2.06,
+    4.64
+   ],
+   "one_in": 71
+  }
+ },
+ "ss": {
+  "selected": 175,
+  "percent": 0.79,
+  "by_hospital": {
+   "A": 123,
+   "B": 52
+  },
+  "percent_by_hospital": {
+   "A": 0.79,
+   "B": 0.8
+  },
+  "percent_by_rotation": [
+   0.0,
+   3.8
+  ],
+  "rotations_with_a_selection": 68,
+  "max_in_a_rotation": 8,
+  "kinds": {
+   "level above": 48,
+   "volatility low": 80,
+   "volatility high": 24,
+   "level below": 23
+  },
+  "flat": 62,
+  "implausible_baseline": 18,
+  "implausible_by_kind": {
+   "level above": 4,
+   "volatility low": 9,
+   "volatility high": 1,
+   "level below": 4
+  },
+  "fio2_charted": 153,
+  "fio2_charted_percent": 87.4,
+  "series_hours_median": 37.0,
+  "by_length": {
+   "12 to 17": {
+    "patients": 8298,
+    "selected": 18,
+    "percent": 0.22
+   },
+   "18 to 23": {
+    "patients": 5481,
+    "selected": 21,
+    "percent": 0.38
+   },
+   "24 to 47": {
+    "patients": 7421,
+    "selected": 87,
+    "percent": 1.17
+   },
+   "48 or more": {
+    "patients": 886,
+    "selected": 49,
+    "percent": 5.53
+   }
+  },
+  "sepsis": {
+   "selected": 175,
+   "selected_with_event": 56,
+   "others": 21911,
+   "others_with_event": 1525,
+   "expected_under_null": 12.43,
+   "p_one_sided": 8.706e-23,
+   "blocks": 21,
+   "odds_ratio": 6.471,
+   "or_lower": 4.589,
+   "or_upper": 9.035
+  },
+  "sepsis_A": {
+   "selected": 123,
+   "selected_with_event": 41,
+   "others": 15489,
+   "others_with_event": 1225,
+   "expected_under_null": 9.868,
+   "p_one_sided": 6.697e-16,
+   "blocks": 15,
+   "odds_ratio": 5.941,
+   "or_lower": 3.955,
+   "or_upper": 8.803
+  },
+  "sepsis_B": {
+   "selected": 52,
+   "selected_with_event": 15,
+   "others": 6422,
+   "others_with_event": 300,
+   "expected_under_null": 2.567,
+   "p_one_sided": 1.488e-08,
+   "blocks": 6,
+   "odds_ratio": 8.187,
+   "or_lower": 4.12,
+   "or_upper": 15.51
+  },
+  "sepsis_after_series": {
+   "selected": 150,
+   "selected_with_event": 31,
+   "others": 21269,
+   "others_with_event": 883,
+   "expected_under_null": 6.374,
+   "p_one_sided": 1.583e-13,
+   "blocks": 21,
+   "odds_ratio": 6.11,
+   "or_lower": 3.943,
+   "or_upper": 9.221
+  },
+  "sepsis_plausible_baseline": {
+   "selected": 157,
+   "selected_with_event": 48,
+   "others": 21911,
+   "others_with_event": 1525,
+   "expected_under_null": 11.0,
+   "p_one_sided": 4.858e-19,
+   "blocks": 21,
+   "odds_ratio": 6.114,
+   "or_lower": 4.229,
+   "or_upper": 8.729
+  },
+  "sepsis_by_block_and_stay_quartile": {
+   "selected": 175,
+   "selected_with_event": 56,
+   "others": 21911,
+   "others_with_event": 1525,
+   "expected_under_null": 20.86,
+   "p_one_sided": 8.45e-14,
+   "blocks": 84,
+   "odds_ratio": 4.203,
+   "or_lower": 2.898,
+   "or_upper": 6.053
+  },
+  "sepsis_by_kind": {
+   "level above": {
+    "with_label": 17,
+    "patients": 48,
+    "percent": 35.4,
+    "interval": [
+     22.2,
+     50.5
+    ]
+   },
+   "volatility low": {
+    "with_label": 28,
+    "patients": 80,
+    "percent": 35.0,
+    "interval": [
+     24.7,
+     46.5
+    ]
+   },
+   "volatility high": {
+    "with_label": 5,
+    "patients": 24,
+    "percent": 20.8,
+    "interval": [
+     7.1,
+     42.2
+    ]
+   },
+   "level below": {
+    "with_label": 6,
+    "patients": 23,
+    "percent": 26.1,
+    "interval": [
+     10.2,
+     48.4
+    ]
+   },
+   "not selected": {
+    "with_label": 1525,
+    "patients": 21911,
+    "percent": 7.0,
+    "interval": [
+     6.6,
+     7.3
+    ]
+   }
+  }
+ },
+ "analytic_selected": 14002,
+ "tolerance_selected": 6056,
+ "ranking": {
+  "largest_k": 50,
+  "samples": 5000,
+  "records": {
+   "without_label": 20505,
+   "without_label_hours_99_percent": 59.0,
+   "without_label_longer_than_60_hours": 111,
+   "with_label_hours_median": 59.0,
+   "with_label_percent_by_series_hours": {
+    "12 to 17": 6.8,
+    "18 to 23": 5.7,
+    "24 to 47": 6.5,
+    "48 or more": 24.3
+   },
+   "rank_correlation_of_radius_with_series_hours": {
+    "fs": 0.235,
+    "ts": -0.03
+   }
+  },
+  "48": {
+   "patients": 20566,
+   "with_label": 1252,
+   "percent": 6.1,
+   "rotations": 105,
+   "patients_per_rotation": [
+    184,
+    209
+   ],
+   "series_hours_quartiles": {
+    "with_label": [
+     15.0,
+     19.0,
+     26.0
+    ],
+    "without_label": [
+     15.0,
+     20.0,
+     27.0
+    ]
+   },
+   "two_stage_selected": 271,
+   "with_label_among_as_many_as_selected": {
+    "level_fs": 46,
+    "radius_fs": 51,
+    "level_ts": 55,
+    "radius_ts": 60
+   },
+   "with_label_among_top": {
+    "level_fs": [
+     24,
+     38,
+     56,
+     72,
+     85,
+     96,
+     108,
+     121,
+     135,
+     141,
+     154,
+     166,
+     174,
+     186,
+     190,
+     197,
+     203,
+     210,
+     219,
+     225,
+     230,
+     238,
+     252,
+     260,
+     268,
+     270,
+     276,
+     285,
+     293,
+     297,
+     301,
+     306,
+     318,
+     326,
+     336,
+     341,
+     347,
+     351,
+     358,
+     364,
+     373,
+     381,
+     393,
+     404,
+     409,
+     414,
+     419,
+     424,
+     426,
+     436
+    ],
+    "radius_fs": [
+     22,
+     42,
+     62,
+     80,
+     90,
+     109,
+     118,
+     126,
+     141,
+     149,
+     160,
+     164,
+     170,
+     182,
+     194,
+     198,
+     208,
+     214,
+     221,
+     231,
+     241,
+     248,
+     259,
+     272,
+     282,
+     291,
+     300,
+     311,
+     317,
+     326,
+     333,
+     340,
+     350,
+     358,
+     366,
+     371,
+     376,
+     380,
+     389,
+     398,
+     402,
+     409,
+     414,
+     425,
+     433,
+     439,
+     447,
+     451,
+     456,
+     463
+    ],
+    "level_ts": [
+     29,
+     47,
+     67,
+     91,
+     104,
+     113,
+     129,
+     145,
+     153,
+     164,
+     175,
+     184,
+     188,
+     194,
+     201,
+     212,
+     216,
+     225,
+     233,
+     238,
+     247,
+     255,
+     266,
+     271,
+     280,
+     286,
+     299,
+     307,
+     322,
+     329,
+     331,
+     341,
+     347,
+     357,
+     365,
+     372,
+     378,
+     383,
+     386,
+     395,
+     405,
+     412,
+     421,
+     428,
+     434,
+     443,
+     445,
+     453,
+     456,
+     466
+    ],
+    "radius_ts": [
+     26,
+     46,
+     65,
+     87,
+     111,
+     130,
+     144,
+     154,
+     164,
+     180,
+     186,
+     199,
+     210,
+     221,
+     232,
+     247,
+     253,
+     263,
+     274,
+     280,
+     290,
+     300,
+     310,
+     320,
+     326,
+     333,
+     338,
+     344,
+     350,
+     356,
+     360,
+     367,
+     374,
+     379,
+     388,
+     394,
+     398,
+     405,
+     417,
+     427,
+     434,
+     440,
+     452,
+     456,
+     460,
+     466,
+     471,
+     479,
+     486,
+     491
+    ]
+   },
+   "percent_among_top": {
+    "level_fs": {
+     "1": 22.9,
+     "3": 17.8,
+     "5": 16.2,
+     "10": 13.4,
+     "20": 10.7,
+     "50": 8.3
+    },
+    "radius_fs": {
+     "1": 21.0,
+     "3": 19.7,
+     "5": 17.1,
+     "10": 14.2,
+     "20": 11.0,
+     "50": 8.8
+    },
+    "level_ts": {
+     "1": 27.6,
+     "3": 21.3,
+     "5": 19.8,
+     "10": 15.6,
+     "20": 11.3,
+     "50": 8.9
+    },
+    "radius_ts": {
+     "1": 24.8,
+     "3": 20.6,
+     "5": 21.1,
+     "10": 17.1,
+     "20": 13.3,
+     "50": 9.4
+    }
+   },
+   "differences": {
+    "radius_ts minus radius_fs": {
+     "larger_for": 50,
+     "not_larger_at": [],
+     "interval_above_zero_for": 40,
+     "interval_not_above_zero_at": [
+      1,
+      2,
+      3,
+      4,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+     ],
+     "mean_over_k": 1.6622,
+     "mean_over_k_interval": [
+      0.8584,
+      2.4865
+     ],
+     "at": {
+      "1": {
+       "difference": 3.8095,
+       "interval": [
+        -4.7619,
+        12.381
+       ]
+      },
+      "3": {
+       "difference": 0.9524,
+       "interval": [
+        -2.8571,
+        5.0794
+       ]
+      },
+      "5": {
+       "difference": 4.0,
+       "interval": [
+        1.1429,
+        7.0476
+       ]
+      },
+      "10": {
+       "difference": 2.9524,
+       "interval": [
+        1.1429,
+        4.8571
+       ]
+      },
+      "20": {
+       "difference": 2.3333,
+       "interval": [
+        1.1905,
+        3.4762
+       ]
+      },
+      "50": {
+       "difference": 0.5333,
+       "interval": [
+        0.0952,
+        0.9905
+       ]
+      }
+     }
+    },
+    "level_ts minus level_fs": {
+     "larger_for": 50,
+     "not_larger_at": [],
+     "interval_above_zero_for": 32,
+     "interval_not_above_zero_at": [
+      1,
+      2,
+      3,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      28
+     ],
+     "mean_over_k": 1.2761,
+     "mean_over_k_interval": [
+      0.5846,
+      1.9755
+     ],
+     "at": {
+      "1": {
+       "difference": 4.7619,
+       "interval": [
+        -2.8571,
+        13.3333
+       ]
+      },
+      "3": {
+       "difference": 3.4921,
+       "interval": [
+        0.0,
+        6.9841
+       ]
+      },
+      "5": {
+       "difference": 3.619,
+       "interval": [
+        1.1429,
+        6.2857
+       ]
+      },
+      "10": {
+       "difference": 2.1905,
+       "interval": [
+        0.6667,
+        3.619
+       ]
+      },
+      "20": {
+       "difference": 0.619,
+       "interval": [
+        -0.381,
+        1.619
+       ]
+      },
+      "50": {
+       "difference": 0.5714,
+       "interval": [
+        0.0762,
+        1.0667
+       ]
+      }
+     }
+    },
+    "radius_fs minus level_fs": {
+     "larger_for": 46,
+     "not_larger_at": [
+      1,
+      12,
+      13,
+      14
+     ],
+     "interval_above_zero_for": 27,
+     "interval_not_above_zero_at": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ],
+     "mean_over_k": 0.6305,
+     "mean_over_k_interval": [
+      0.2979,
+      0.9648
+     ],
+     "at": {
+      "1": {
+       "difference": -1.9048,
+       "interval": [
+        -5.7143,
+        1.9048
+       ]
+      },
+      "3": {
+       "difference": 1.9048,
+       "interval": [
+        -0.6349,
+        4.4444
+       ]
+      },
+      "5": {
+       "difference": 0.9524,
+       "interval": [
+        -0.9524,
+        2.8571
+       ]
+      },
+      "10": {
+       "difference": 0.7619,
+       "interval": [
+        -0.1905,
+        1.7143
+       ]
+      },
+      "20": {
+       "difference": 0.2857,
+       "interval": [
+        -0.3333,
+        0.9048
+       ]
+      },
+      "50": {
+       "difference": 0.5143,
+       "interval": [
+        0.1333,
+        0.8952
+       ]
+      }
+     }
+    },
+    "radius_ts minus level_ts": {
+     "larger_for": 46,
+     "not_larger_at": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "interval_above_zero_for": 19,
+     "interval_not_above_zero_at": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      29,
+      30,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+     ],
+     "mean_over_k": 1.0165,
+     "mean_over_k_interval": [
+      0.1705,
+      1.9061
+     ],
+     "at": {
+      "1": {
+       "difference": -2.8571,
+       "interval": [
+        -11.4286,
+        4.7619
+       ]
+      },
+      "3": {
+       "difference": -0.6349,
+       "interval": [
+        -5.0794,
+        3.8095
+       ]
+      },
+      "5": {
+       "difference": 1.3333,
+       "interval": [
+        -1.9048,
+        4.5714
+       ]
+      },
+      "10": {
+       "difference": 1.5238,
+       "interval": [
+        -0.1905,
+        3.1429
+       ]
+      },
+      "20": {
+       "difference": 2.0,
+       "interval": [
+        0.8571,
+        3.1905
+       ]
+      },
+      "50": {
+       "difference": 0.4762,
+       "interval": [
+        -0.1905,
+        1.1048
+       ]
+      }
+     }
+    }
+   }
+  },
+  "60": {
+   "patients": 21846,
+   "with_label": 1367,
+   "percent": 6.3,
+   "rotations": 105,
+   "patients_per_rotation": [
+    199,
+    216
+   ],
+   "series_hours_quartiles": {
+    "with_label": [
+     15.0,
+     20.0,
+     28.0
+    ],
+    "without_label": [
+     15.0,
+     20.0,
+     29.0
+    ]
+   },
+   "two_stage_selected": 294,
+   "with_label_among_as_many_as_selected": {
+    "level_fs": 54,
+    "radius_fs": 59,
+    "level_ts": 60,
+    "radius_ts": 64
+   },
+   "with_label_among_top": {
+    "level_fs": [
+     26,
+     39,
+     53,
+     75,
+     87,
+     94,
+     103,
+     121,
+     137,
+     148,
+     152,
+     170,
+     180,
+     188,
+     201,
+     206,
+     214,
+     220,
+     227,
+     231,
+     242,
+     249,
+     255,
+     267,
+     274,
+     281,
+     293,
+     299,
+     306,
+     311,
+     320,
+     330,
+     336,
+     340,
+     345,
+     355,
+     361,
+     367,
+     373,
+     381,
+     388,
+     395,
+     404,
+     411,
+     417,
+     427,
+     436,
+     440,
+     449,
+     457
+    ],
+    "radius_fs": [
+     26,
+     46,
+     61,
+     76,
+     92,
+     109,
+     125,
+     135,
+     142,
+     152,
+     163,
+     175,
+     186,
+     193,
+     199,
+     210,
+     221,
+     227,
+     232,
+     246,
+     251,
+     257,
+     267,
+     280,
+     287,
+     295,
+     305,
+     318,
+     325,
+     337,
+     349,
+     355,
+     361,
+     365,
+     373,
+     381,
+     391,
+     403,
+     412,
+     415,
+     425,
+     429,
+     435,
+     445,
+     453,
+     456,
+     461,
+     465,
+     474,
+     482
+    ],
+    "level_ts": [
+     27,
+     48,
+     67,
+     92,
+     108,
+     119,
+     129,
+     147,
+     155,
+     170,
+     185,
+     191,
+     197,
+     203,
+     211,
+     217,
+     224,
+     229,
+     238,
+     249,
+     254,
+     262,
+     272,
+     281,
+     284,
+     293,
+     299,
+     310,
+     323,
+     333,
+     339,
+     344,
+     356,
+     365,
+     370,
+     382,
+     388,
+     395,
+     401,
+     406,
+     410,
+     416,
+     420,
+     426,
+     441,
+     448,
+     453,
+     459,
+     465,
+     477
+    ],
+    "radius_ts": [
+     27,
+     48,
+     66,
+     88,
+     109,
+     133,
+     148,
+     162,
+     173,
+     183,
+     197,
+     208,
+     217,
+     229,
+     243,
+     252,
+     262,
+     277,
+     286,
+     291,
+     303,
+     312,
+     324,
+     333,
+     341,
+     349,
+     356,
+     364,
+     369,
+     373,
+     380,
+     386,
+     390,
+     397,
+     404,
+     413,
+     419,
+     424,
+     428,
+     439,
+     445,
+     456,
+     461,
+     468,
+     479,
+     489,
+     496,
+     504,
+     510,
+     514
+    ]
+   },
+   "percent_among_top": {
+    "level_fs": {
+     "1": 24.8,
+     "3": 16.8,
+     "5": 16.6,
+     "10": 14.1,
+     "20": 11.0,
+     "50": 8.7
+    },
+    "radius_fs": {
+     "1": 24.8,
+     "3": 19.4,
+     "5": 17.5,
+     "10": 14.5,
+     "20": 11.7,
+     "50": 9.2
+    },
+    "level_ts": {
+     "1": 25.7,
+     "3": 21.3,
+     "5": 20.6,
+     "10": 16.2,
+     "20": 11.9,
+     "50": 9.1
+    },
+    "radius_ts": {
+     "1": 25.7,
+     "3": 21.0,
+     "5": 20.8,
+     "10": 17.4,
+     "20": 13.9,
+     "50": 9.8
+    }
+   },
+   "differences": {
+    "radius_ts minus radius_fs": {
+     "larger_for": 50,
+     "not_larger_at": [],
+     "interval_above_zero_for": 39,
+     "interval_not_above_zero_at": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      38,
+      39,
+      40,
+      41,
+      44,
+      45
+     ],
+     "mean_over_k": 1.6843,
+     "mean_over_k_interval": [
+      0.8113,
+      2.5438
+     ],
+     "at": {
+      "1": {
+       "difference": 0.9524,
+       "interval": [
+        -9.5238,
+        11.4286
+       ]
+      },
+      "3": {
+       "difference": 1.5873,
+       "interval": [
+        -2.8571,
+        5.7143
+       ]
+      },
+      "5": {
+       "difference": 3.2381,
+       "interval": [
+        0.0,
+        6.4762
+       ]
+      },
+      "10": {
+       "difference": 2.9524,
+       "interval": [
+        1.1429,
+        4.8571
+       ]
+      },
+      "20": {
+       "difference": 2.1429,
+       "interval": [
+        0.9048,
+        3.3333
+       ]
+      },
+      "50": {
+       "difference": 0.6095,
+       "interval": [
+        0.1333,
+        1.1048
+       ]
+      }
+     }
+    },
+    "level_ts minus level_fs": {
+     "larger_for": 50,
+     "not_larger_at": [],
+     "interval_above_zero_for": 16,
+     "interval_not_above_zero_at": [
+      1,
+      2,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+     ],
+     "mean_over_k": 1.1651,
+     "mean_over_k_interval": [
+      0.3989,
+      1.9376
+     ],
+     "at": {
+      "1": {
+       "difference": 0.9524,
+       "interval": [
+        -8.5714,
+        10.4762
+       ]
+      },
+      "3": {
+       "difference": 4.4444,
+       "interval": [
+        0.3175,
+        8.5714
+       ]
+      },
+      "5": {
+       "difference": 4.0,
+       "interval": [
+        1.3333,
+        6.8571
+       ]
+      },
+      "10": {
+       "difference": 2.0952,
+       "interval": [
+        0.381,
+        3.7143
+       ]
+      },
+      "20": {
+       "difference": 0.8571,
+       "interval": [
+        -0.1917,
+        1.9524
+       ]
+      },
+      "50": {
+       "difference": 0.381,
+       "interval": [
+        -0.1143,
+        0.8571
+       ]
+      }
+     }
+    },
+    "radius_fs minus level_fs": {
+     "larger_for": 48,
+     "not_larger_at": [
+      1,
+      15
+     ],
+     "interval_above_zero_for": 27,
+     "interval_not_above_zero_at": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ],
+     "mean_over_k": 0.772,
+     "mean_over_k_interval": [
+      0.4238,
+      1.1369
+     ],
+     "at": {
+      "1": {
+       "difference": 0.0,
+       "interval": [
+        -4.7619,
+        4.7619
+       ]
+      },
+      "3": {
+       "difference": 2.5397,
+       "interval": [
+        -0.3175,
+        5.7143
+       ]
+      },
+      "5": {
+       "difference": 0.9524,
+       "interval": [
+        -0.7619,
+        2.6667
+       ]
+      },
+      "10": {
+       "difference": 0.381,
+       "interval": [
+        -0.6667,
+        1.4286
+       ]
+      },
+      "20": {
+       "difference": 0.7143,
+       "interval": [
+        0.1905,
+        1.2393
+       ]
+      },
+      "50": {
+       "difference": 0.4762,
+       "interval": [
+        0.1333,
+        0.8005
+       ]
+      }
+     }
+    },
+    "radius_ts minus level_ts": {
+     "larger_for": 46,
+     "not_larger_at": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "interval_above_zero_for": 37,
+     "interval_not_above_zero_at": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      39
+     ],
+     "mean_over_k": 1.2912,
+     "mean_over_k_interval": [
+      0.3766,
+      2.207
+     ],
+     "at": {
+      "1": {
+       "difference": 0.0,
+       "interval": [
+        -8.5714,
+        8.5714
+       ]
+      },
+      "3": {
+       "difference": -0.3175,
+       "interval": [
+        -4.7619,
+        4.127
+       ]
+      },
+      "5": {
+       "difference": 0.1905,
+       "interval": [
+        -3.0476,
+        3.4286
+       ]
+      },
+      "10": {
+       "difference": 1.2381,
+       "interval": [
+        -0.5714,
+        3.0476
+       ]
+      },
+      "20": {
+       "difference": 2.0,
+       "interval": [
+        0.7143,
+        3.2381
+       ]
+      },
+      "50": {
+       "difference": 0.7048,
+       "interval": [
+        0.1333,
+        1.2762
+       ]
+      }
+     }
+    }
+   }
+  }
+ },
+ "figures": {
+  "maps": {
+   "fs": {
+    "smallest_selected_radius": 2.62,
+    "largest_unselected_radius": 2.74,
+    "beyond_the_frame": 302,
+    "frame": 9.0
+   },
+   "ts": {
+    "smallest_selected_radius": 3.54,
+    "largest_unselected_radius": 4.09,
+    "beyond_the_frame": 5,
+    "frame": 7.0,
+    "selected_by_kind": {
+     "level above": 142,
+     "level below": 19,
+     "volatility high": 21,
+     "volatility low": 127
+    }
+   }
+  },
+  "trajectories": [
+   {
+    "panel": "A",
+    "description": "Level above",
+    "hours": 15,
+    "level_estimate": 10.3,
+    "sd_ratio": 0.6,
+    "radius_two_stage": 4.3
+   },
+   {
+    "panel": "B",
+    "description": "Volatility too low",
+    "hours": 37,
+    "level_estimate": -2.9,
+    "sd_ratio": 0.16,
+    "radius_two_stage": 4.35
+   },
+   {
+    "panel": "C",
+    "description": "Volatility too high",
+    "hours": 12,
+    "level_estimate": 13.1,
+    "sd_ratio": 3.9,
+    "radius_two_stage": 4.14
+   },
+   {
+    "panel": "D",
+    "description": "Not selected",
+    "hours": 18,
+    "level_estimate": -0.1,
+    "sd_ratio": 0.98,
+    "radius_two_stage": 0.84
+   }
+  ],
+  "dependence": {
+   "mean_working_correlation": 0.32,
+   "ar1_model_lags_1_3": [
+    0.21,
+    -0.0,
+    -0.06
+   ]
+  }
+ }
+}
