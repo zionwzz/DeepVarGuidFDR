@@ -34,10 +34,10 @@ def direction_table(D):
             cid=f'B_m2000_b0.5_x{ratio}'+('' if direction=='both' else '_'+direction)
             for method in ('GS','BH','Union'):values.append(f'{100*row(D,cid,"analytic",method,.1).power_mean:.1f}')
         rows.append(' & '.join(values)+r'\\')
-    return rsty._table(r'Direction pooling at the $m=2000$, $\beta=0.5$ slice of the unified boundary grid. '
-        r'Power (\%) at $q=0.10$, 500 repetitions per row and direction, '
-        r'$\nu=\lceil10(\log m)^2\rceil$. GS and BH use the joint pair; Union fits the two coordinates at $q/2$ each. '
-        r'All three methods share the data. GS and BH share the joint-score gains over Union.',
+    return rsty._table(r'Boundary experiment at $m=2000$ and $\beta=0.5$: power (\%) at $q=0.10$ by the direction of the '
+        r'departures, 500 repetitions per row and direction, $\nu=\lceil10(\log m)^2\rceil$. GS and BH use the '
+        r'joint pair; Union fits the two coordinates separately at $q/2$ each. The three procedures use the '
+        r'same data.',
         'tab:task-directions','r'*9,[r' & \multicolumn{3}{c}{Level only} & \multicolumn{3}{c}{Scale only} & \multicolumn{3}{c}{Joint}\\',
         r'\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}',r'$r/\beta$ & GS & BH & Union & GS & BH & Union & GS & BH & Union\\'],rows,first='l')
 

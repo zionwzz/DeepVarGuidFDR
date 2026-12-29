@@ -1,5 +1,6 @@
-"""Tail calibration of patient-studentised Hotelling scores on (v, |v|^p) (Discussion).
-Prints actual/nominal tail ratios for chi-square(2) and F(2, n-2) calibration."""
+"""Tail calibration of patient-studentised Hotelling scores on (v, |v|^p) (Supplementary Section S4).
+Prints actual/nominal tail ratios for chi-square(2) and F(2, n-2) calibration; the output is stored in
+simulations/results/studentized_tails.txt."""
 import numpy as np
 from scipy import stats, special
 rng = np.random.default_rng(1)

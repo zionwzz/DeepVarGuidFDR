@@ -25,7 +25,7 @@ what the paper's workflow needs.  No measurement is summarised and no label is u
 
 Writes, in <work>:
 
-    blocks/<block>/epochs.csv     epoch table of the block (input of run_blocks.py)
+    blocks/<block>/epochs.csv     epoch table of the block (input of application/prepare_cohort.py)
     blocks_manifest.csv           block, hospital system, number of eligible patients
     cohort_summary.json           patients read and eligible, block sizes, the rule
     patients/<A|B>.csv            per patient: hours recorded, first hour of the window, whether

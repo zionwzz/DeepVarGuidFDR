@@ -2,7 +2,7 @@
 
 Section 4 of the paper and Supplementary Sections S5 and S6. The main study has six experiments, 101 cells and
 43,900 cell-repetitions (Sections 4.2 to 4.4); the boundary experiment (Section 4.5), the experiment on reported
-signatures (Supplementary Section S6) and the null tails of the radius (Supplementary Figure S2) do not involve
+signatures (Supplementary Section S6) and the null tails of the radius (Supplementary Section S5.3) do not involve
 the two-stage calibration and have records of their own.
 
 ## Files
@@ -27,15 +27,17 @@ the two-stage calibration and have records of their own.
     simulations/main_study_finalise.py, main_study_tables.py, main_study_progress.py     summaries of the runs
     simulations/boundary_experiment.py     runner of the boundary experiment
     simulations/signature_experiment.py    runner of the experiment on reported signatures
-    simulations/figure_null_tails.py       Supplementary Figure S2; writes figures/null_tails.pdf and
+    simulations/figure_null_tails.py       the null tails of the radius; writes figures/null_tails.pdf and
                                            simulations/results/null_tails.csv
     simulations/check_studentized_tails.py, check_reference_law_shift.py     two numerical checks quoted in Supplementary
-                                           Sections S4 and S2; the second writes simulations/results/reference_law_shift.csv
+                                           Sections S4 and S2; the first prints its result, which is stored in
+                                           simulations/results/studentized_tails.txt, and the second writes
+                                           simulations/results/reference_law_shift.csv
     simulations/checks/check_final_reference.py     checks of the final standardisation (Supplementary Sections S2, S4.1)
     simulations/report_simulation_study.py figures (ms_robustness, ms_neural, ms_typical, ms_contamination), complete
                                            tables and numbers of the main study, from the summaries
-    simulations/report_boundary_signatures.py     Figure 4, Supplementary Tables S18 and S19, every cell of the boundary
-                                           experiment, the source of complete_tables.pdf and the numbers quoted
+    simulations/report_boundary_signatures.py     Figure 4, the tables of Supplementary Sections S5.6 and S6, every cell
+                                           of the boundary experiment and the numbers quoted
     simulations/report_common.py, report_labels.py, report_boundary.py, report_signatures.py, report_style.py
                                            helpers of the two report scripts
     simulations/tests/                     unit tests: SLOPE against BH, the support identity, the GLS decomposition,
@@ -47,8 +49,10 @@ the two-stage calibration and have records of their own.
     simulations/results/reference_tables/  reference functions F_n for every size of reference set used in the paper
                                            (a function that is not there is computed and stored)
     report/                                output of report_simulation_study.py; supplement_tables.tex has the complete
-                                           tables by nominal level, which the supplement prints by experiment, in the
-                                           order R, N, G, S, K, H
+                                           tables at both nominal levels and, last, the table of the second stage in
+                                           experiment N. The supplement prints the tables at 0.05, and the file
+                                           complete_tables_main_study_q010.pdf at the top of the repository those at
+                                           0.10, both in the order R, N, G, S, K, H
     report_boundary_signatures/            output of report_boundary_signatures.py
     figures/                               output of figure_null_tails.py
     short_series/                          the study with series of 12 and 24 epochs (Supplementary Section S5.5)
@@ -67,7 +71,7 @@ Python and of the packages of the run. The files with one row per repetition (`b
 | `PL` | second stage applied to the analytic pair (experiments R and N) | PL |
 | `TS0` | normal reference fitted to the first-stage scores | score-scale reference |
 | `oracle` | true population functions, correlation and innovation law | benchmark |
-| `TS8`, `NS2`, `PL0` | the two-stage pairs at 0.8 q; the first-stage pair formed with the calibration constants and working correlation of the second stage; the score-scale reference applied to the analytic pair | not reported; named in Supplementary Section S5.3 |
+| `TS8`, `NS2`, `PL0` | the two-stage pairs at 0.8 q; the first-stage pair formed with the calibration constants and working correlation of the second stage; the score-scale reference applied to the analytic pair | not reported |
 
 Columns `stage2_*` of the summaries are diagnostics of the second stage, `ref_*` describe the reference routine on its
 linear scores and `score_ref_*` the routine on the first-stage pairs.
@@ -82,9 +86,8 @@ linear scores and `score_ref_*` the routine on the first-stage pairs.
     python3 -m simulations.boundary_experiment --output simulations/results/boundary_experiment
     python3 -m simulations.signature_experiment --output simulations/results/signature_experiment
     python3 -m simulations.report_boundary_signatures --out report_boundary_signatures
-    (cd report_boundary_signatures && pdflatex complete_tables.tex && pdflatex complete_tables.tex)   # ../complete_tables.pdf
     python3 -m simulations.figure_null_tails
-    python3 simulations/check_studentized_tails.py
+    python3 simulations/check_studentized_tails.py > simulations/results/studentized_tails.txt
     python3 -m simulations.check_reference_law_shift
     python3 -m unittest discover -s simulations/tests -t .
 
@@ -93,7 +96,7 @@ torch 2.2.2; experiment N, which fits the networks, takes most of the time. The 
 experiment on reported signatures used Python 3.13.6 and the package versions in their manifests. The report scripts
 and the checks were run with Python 3.13; `check_final_reference.py` takes about two hours on two cores,
 `figure_null_tails` about half a minute (it reproduces `null_tails.csv` byte for byte), `check_studentized_tails.py`
-about ten minutes and `check_reference_law_shift` about nine.
+about a minute (it reproduces `studentized_tails.txt` byte for byte) and `check_reference_law_shift` about nine minutes.
 
 ## Study with series of 12 and 24 epochs (`short_series/`)
 

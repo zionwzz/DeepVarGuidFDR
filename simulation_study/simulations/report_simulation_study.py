@@ -5,7 +5,8 @@ Reads the summaries written by the finalise step (one summary.csv per experiment
     python3 -m simulations.report_simulation_study --results <folder with R, H, G, S, K, N> --out <folder>
 
 Writes in <out>:
-    figures/ms_neural.pdf (main paper), ms_typical.pdf, ms_contamination.pdf (supplement)
+    figures/ms_robustness.pdf, ms_neural.pdf (Figures 2 and 3 of the main paper), ms_typical.pdf,
+    ms_contamination.pdf (experiments H and K)
     supplement_tables.tex        every cell, both nominal levels, group SLOPE and Benjamini-Hochberg
     numbers.json                 the numbers quoted in the text, each with the rule that gives it
 

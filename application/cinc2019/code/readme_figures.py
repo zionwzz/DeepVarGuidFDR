@@ -8,10 +8,10 @@ Reads what report_cinc.py reads (that script is imported for the data and for th
 and <work>/report/numbers.json.  Writes in <out>, as application/make_figures.py does for one cohort:
 
   figures (PDF and PNG)
-    fig1_calibration_qq          the drawing of cinc_calibration_qq (Supplementary Figure S5 of the paper)
-    fig2_residual_dependence     cinc_residual_dependence (Supplementary Figure S6)
-    fig3_population_fit          cinc_population_fit (Supplementary Figure S7)
-    fig4_patient_reference       cinc_patient_reference (Supplementary Figure S8)
+    fig1_calibration_qq          the drawing of cinc_calibration_qq (diagnostics of Supplementary Section S7 of the paper)
+    fig2_residual_dependence     cinc_residual_dependence (the same section)
+    fig3_population_fit          cinc_population_fit (the same section)
+    fig4_patient_reference       cinc_patient_reference (the same section)
     fig5_patient_map             level and volatility scores of the screened patients, first stage
     fig6_patient_map_two_stage   the same for the two-stage analysis
     fig5_6_patient_maps          the two side by side: panels (a) and (b) of Figure 5 of the paper, which report_cinc.py
@@ -359,7 +359,8 @@ RANK_COLUMN = {"level_fs": "first_stage_level_score", "radius_fs": "first_stage_
 
 
 def label_among_top(ranking):
-    """Counts behind Figure 12 and Supplementary Table S23: one row per limit on the end of the series and k."""
+    """Counts behind Figure 12 and the table of rankings of Supplementary Section S7: one row per limit on the end of the
+    series and k."""
     rows = []
     for hours in rc.RANK_HOURS:
         r = ranking[str(hours)]
@@ -420,14 +421,14 @@ def notes(n, summary, agreement, curve, outcome, extra, info, out):
         f"cohort that do not contain it. Blocks and folds are drawn from the seeds {info['block_seed']} and {info['split_seed']}.", "",
         "**Reading.** Figures 1 to 4 are diagnostics. FDR is targeted within "
         "each rotation; numbers summed over rotations and blocks, and the attribution of a selection to the coordinate of larger score, "
-        "are descriptive. `fig1` to `fig4`, `fig5_6_patient_maps`, `fig8` and `fig12` are the drawings of the paper (Supplementary Figures S5 to S8, and "
-        "panels (a) and (b), (d) to (g) and (c) of Figure 5 of the main text). The tables beside this file hold "
+        "are descriptive. `fig1` to `fig4` show the diagnostics of Supplementary Section S7, and `fig5_6_patient_maps`, `fig8` and "
+        "`fig12` are the drawings of panels (a) and (b), (d) to (g) and (c) of Figure 5 of the main text. The tables beside this file hold "
         "the numbers by rotation: "
         "`summary_by_rotation.csv` (cohort sizes, working correlation, first-stage location and scale, SD of the normal scores, fitted law "
         "of offsets, final standardisation, numbers selected), `agreement.csv`, `discovery_curve.csv` and `outcome_summary.csv`; "
         "`label_among_top.csv` holds the counts of Figure 12. In "
         "them `first_stage` and `two_stage` are the two analyses of the paper and `score_scale_reference` is the score-scale reference of "
-        "its simulation study. The data have no diagnosis group, so the summary by cancer type of the README has no counterpart here.", "",
+        "its simulation study.", "",
         "## Diagnostics", "",
         f"- **Figure 1** (`fig1_calibration_qq`). Quantiles of the whitened residuals against the standard normal law, before (grey) "
         "and after (orange) the first calibration stage, one line per rotation. Left: calibration patients. Right: screened patients, "

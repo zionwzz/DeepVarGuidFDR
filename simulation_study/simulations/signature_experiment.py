@@ -4,8 +4,7 @@ A repetition has 783 training, 168 calibration and 168 screened patients with se
 population functions learned by two SiLU networks, signals of strength r = 1 in 10% of the patients of each cohort,
 and Gaussian or t5 innovations.  The signatures that group SLOPE reports on the first-stage pairs (NS-GS) are compared
 with the raw effects of the patients that the BH procedure selects (NS-BH): loss against the true offsets, and change
-and overlap when the innovations of the screened patients and the calibration cohort are drawn again.  The design is
-set out in the file complete_tables.pdf of the repository.
+and overlap when the innovations of the screened patients and the calibration cohort are drawn again.
 
     python -m simulations.signature_experiment --output simulations/results/signature_experiment
 

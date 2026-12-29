@@ -66,14 +66,14 @@ def main_tables(A):
                         value(r,"joint_mse"),value(r,"joint_mse_nonnull"),
                         value(r,"joint_mse_null"),value(r,"signature_variation"),
                         value(r,"jaccard",True,1)])+r"\\")
-    cap = (r"Signature estimation and repeatability in a learned-baseline experiment with series of 24 epochs, "
-           r"$q=0.05$. Entries are means (Monte Carlo standard errors). Loss is the mean "
-           r"$\mathcal I_i(\widehat a_i-a_i)^2+2\nu_i(\widehat c_i-c_i)^2$. "
-           r"Change uses the same weights for squared differences between repeated signatures. "
-           r"Networks, patient covariates and effects are fixed between repeats; outcome innovations "
-           r"and the calibration cohort are regenerated. Jaccard overlap (\%) excludes pairs of empty "
-           r"sets: 298--299 valid repetitions for Gaussian data and 298 for $t_5$. "
-           r"NS-BH reports unshrunken estimates on its selected set.")
+    cap = (r"Reported signatures at $q=0.05$: estimation error and repeatability, means (Monte Carlo standard "
+           r"errors) over 300 repetitions. NS-GS is GS and NS-BH the BH procedure, both on the first-stage pairs; "
+           r"NS-BH reports the raw estimates of the patients it selects. Loss is the mean of "
+           r"$\mathcal I_i(\widehat a_i-a_i)^2+2\nu_i(\widehat c_i-c_i)^2$ over all, nonnull and null screening "
+           r"patients. Change is the mean of the same weighted squared difference between the two signatures of a "
+           r"patient when the innovations of the screening patients and the calibration cohort are drawn again, with "
+           r"the networks and the covariates and offsets of the patients kept. Jaccard is the overlap (\%) of the "
+           r"two selections, over the 298 or 299 repetitions in which at least one of them is not empty.")
     t2 = rsty._table(cap,"tab:signature-comparison","lrrrrr",
         [r"Law & Method & All loss & Nonnull loss & Null loss & Change & Jaccard\\"],rows,sep="2pt")
     return t1+"\n"+t2

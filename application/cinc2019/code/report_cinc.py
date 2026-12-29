@@ -1,7 +1,7 @@
 """Numbers, tables and figures of the CinC 2019 application over all blocks (rotation design, series of unequal length).
 
-Reads the files written by run_application.py and second_stage_blocks.py for every block, law_by_rotation.csv and
-the patient files of prepare_cinc_rotation.py (which hold the sepsis label).  Unit: a screened patient; every
+Reads the files written by run_application.py and apply_second_stage.py for every block, law_by_rotation.csv and
+the patient files of build_cinc_mixed.py (which hold the sepsis label).  Unit: a screened patient; every
 eligible patient is screened once.
 
     python3 -I report_cinc.py --work <work> --out <work>/report
@@ -18,7 +18,8 @@ Writes in <out>:
                                                               numbers selected by kind; label among the highest-ranked
     figures/cinc_trajectories_defg                            main paper, Figure 5 (d)-(g): series of four patients
     figures/cinc_trajectories                                 the same four series as a figure of its own (README figures)
-    figures/cinc_calibration_qq, cinc_residual_dependence, cinc_population_fit, cinc_patient_reference   supplement
+    figures/cinc_calibration_qq, cinc_residual_dependence, cinc_population_fit, cinc_patient_reference
+                                                              diagnostics of Supplementary Section S7
     patient_level/trajectory_patients.csv        the patients shown (stays in the working folder)
 
 Sepsis: SepsisLabel 1 in at least one hour of the record.  Tests: conditional estimate of the common odds ratio
